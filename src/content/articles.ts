@@ -1,0 +1,521 @@
+import type { Article, Block } from "./types";
+import electro from "@/assets/electrodomesticos.webp";
+import condensacion from "@/assets/ventana-condensacion.webp";
+import burlete from "@/assets/ventana-burlete.webp";
+import salon from "@/assets/hero-salon.webp";
+
+/**
+ * Artículos del sitio. Para añadir uno nuevo, copia un objeto, cambia el slug
+ * (será la URL /articulos/slug) y rellena sus secciones.
+ */
+export const ARTICLES: Article[] = [
+  {
+    slug: "reducir-consumo-electrico-en-casa",
+    title: "Cómo reducir el consumo eléctrico en casa sin perder comodidad",
+    description:
+      "Hábitos y ajustes sencillos para gastar menos electricidad en casa: entender la factura, reducir el consumo en espera, iluminación, cocina y lavado.",
+    standfirst:
+      "Gastar menos luz no significa vivir peor. La mayor parte del margen está en entender cuándo y en qué se consume, y en corregir pequeños hábitos que se repiten cada día.",
+    category: "ahorro-energetico",
+    tags: ["factura de la luz", "hábitos", "consumo en espera", "iluminación"],
+    published: "2026-11-16",
+    updated: "2026-12-01",
+    sections: [
+      {
+        id: "empieza-por-la-factura",
+        heading: "Empieza por entender tu factura",
+        blocks: [
+          { type: "p", text: "Antes de cambiar nada, conviene saber de dónde partes. La factura eléctrica suele separar dos conceptos: la potencia contratada, que pagas aunque no consumas, y la energía consumida, medida en kilovatios hora (kWh). Reducir el consumo actúa sobre la segunda parte; revisar la potencia actúa sobre la primera." },
+          { type: "p", text: "Si tu contrato distingue franjas horarias, el precio de cada kWh cambia según la hora. En ese caso, mover tareas flexibles —la lavadora, el lavavajillas— a las horas más baratas puede notarse aunque consumas lo mismo. Comprueba en tu factura o en el área de clientes de tu comercializadora qué tipo de tarifa tienes y cuáles son sus franjas." },
+          { type: "p", text: "Muchas distribuidoras ofrecen además el historial de consumo por horas a partir del contador digital. Es la herramienta más fiable para ver patrones: picos a la hora de cenar, consumo nocturno que no esperabas o diferencias entre invierno y verano." },
+        ],
+      },
+      {
+        id: "consumo-en-espera",
+        heading: "El consumo que no ves: aparatos en espera",
+        blocks: [
+          { type: "p", text: "Televisores, descodificadores, consolas, cargadores o equipos de sonido siguen consumiendo con la luz piloto encendida. Por separado es poco, pero suman las 24 horas del día. Cuánto representa en tu casa depende de cuántos aparatos tengas y de su antigüedad." },
+          { type: "ul", items: [
+            "Agrupa los equipos del salón o del escritorio en una regleta con interruptor y apágala por la noche.",
+            "Desenchufa los cargadores cuando no estén cargando nada.",
+            "Revisa en los menús de la televisión o la consola si hay un modo de arranque rápido: suele aumentar el consumo en espera.",
+            "No apagues de la regleta el router si de él dependen alarmas, teleasistencia u otros servicios que deban estar siempre conectados.",
+          ] },
+        ],
+      },
+      {
+        id: "iluminacion",
+        heading: "Iluminación: el cambio más fácil",
+        blocks: [
+          { type: "p", text: "Si aún tienes bombillas incandescentes o halógenas, sustituirlas por LED es de los cambios más sencillos: consumen bastante menos para la misma luz y duran más. Al comprar, fíjate en los lúmenes (la cantidad de luz) más que en los vatios, y en la temperatura de color: los tonos cálidos (alrededor de 2.700–3.000 K) resultan más acogedores en salones y dormitorios." },
+          { type: "p", text: "Aprovechar la luz natural, mantener limpias las lámparas y usar luz puntual donde se trabaja, en lugar de iluminar toda la estancia, completan el ahorro sin pérdida de confort." },
+        ],
+      },
+      {
+        id: "cocina-y-lavado",
+        heading: "Cocina, lavado y frío",
+        blocks: [
+          { type: "p", text: "Los aparatos que producen calor o frío son los que más pesan en la factura. En [este artículo sobre electrodomésticos](art:electrodomesticos-que-mas-consumen) explicamos cómo identificar cuáles consumen más en tu caso. Algunas pautas generales:" },
+          { type: "ul", items: [
+            "Lava con programas de baja temperatura o eco cuando la ropa no esté muy sucia: calentar el agua es lo que más energía requiere.",
+            "Pon la lavadora y el lavavajillas con carga completa, sin sobrecargarlos.",
+            "Usa tapa al cocinar y ajusta el tamaño del recipiente al de la placa o el fuego.",
+            "No introduzcas comida caliente en el frigorífico y revisa que las gomas de la puerta cierren bien.",
+            "Mantén el frigorífico separado de la pared y lejos de fuentes de calor como el horno o el sol directo.",
+            "Si tienes secadora, limpia el filtro tras cada uso y tiende al aire siempre que puedas.",
+          ] },
+        ],
+      },
+      {
+        id: "climatizacion",
+        heading: "Calefacción y aire acondicionado eléctricos",
+        blocks: [
+          { type: "p", text: "Si te calientas o refrescas con electricidad, la climatización puede ser una parte importante del consumo. Ajustar bien la temperatura y evitar pérdidas de calor tiene más efecto que cualquier otro hábito. Te lo contamos en detalle en [a qué temperatura poner la calefacción](art:temperatura-calefaccion-confort) y en [cómo aislar una ventana del frío sin obras](art:aislar-ventana-del-frio-sin-obras)." },
+          { type: "note", tone: "safety", title: "Seguridad con estufas y radiadores eléctricos", text: "No conectes estufas o radiadores eléctricos a regletas o alargadores: enchúfalos directamente a la pared. Mantén una distancia prudente con cortinas, ropa y muebles, y no los dejes encendidos sin supervisión o mientras duermes si el fabricante no lo permite." },
+        ],
+      },
+      {
+        id: "checklist",
+        heading: "Lista de comprobación rápida",
+        blocks: [
+          { type: "checklist", title: "Para esta semana", items: [
+            "Localizo en mi factura la potencia contratada y el tipo de tarifa.",
+            "Consulto mi consumo por horas en la web de la distribuidora o comercializadora.",
+            "Agrupo los aparatos del salón en una regleta con interruptor.",
+            "Cambio a LED las bombillas que más horas están encendidas.",
+            "Programo la lavadora en eco y con carga completa.",
+            "Reviso la temperatura y las gomas del frigorífico.",
+          ] },
+          { type: "p", text: "El ahorro real depende de tus aparatos, de cómo los uses, de tu tarifa y de tu vivienda. Por eso no damos cifras genéricas: lo más útil es comparar tu propio consumo antes y después de cada cambio." },
+        ],
+      },
+    ],
+    related: ["electrodomesticos-que-mas-consumen", "temperatura-calefaccion-confort", "aislar-ventana-del-frio-sin-obras"],
+  },
+  {
+    slug: "electrodomesticos-que-mas-consumen",
+    title: "Qué electrodomésticos consumen más electricidad y cómo comprobarlo",
+    description:
+      "Qué aparatos suelen pesar más en el consumo de una vivienda y cómo medir el tuyo con la etiqueta energética, un enchufe medidor o los datos del contador.",
+    standfirst:
+      "No hay una lista universal: el electrodoméstico que más gasta en una casa puede ser secundario en otra. Lo que sí puedes hacer es medir y comparar con criterio.",
+    category: "ahorro-energetico",
+    tags: ["electrodomésticos", "etiqueta energética", "medir consumo", "contador"],
+    published: "2026-11-20",
+    updated: "2026-11-28",
+    image: { src: electro, alt: "Rincón de cocina con lavadora y un enchufe medidor de consumo sobre la encimera" },
+    sections: [
+      {
+        id: "potencia-y-tiempo",
+        heading: "Potencia por tiempo de uso: la clave",
+        blocks: [
+          { type: "p", text: "El consumo de un aparato depende de dos cosas: la potencia que demanda (en vatios) y el tiempo que está funcionando. Un horno tiene mucha potencia pero se usa poco rato; un frigorífico tiene poca potencia pero funciona todo el día, todos los días. Por eso ambos pueden acabar consumiendo cantidades parecidas a lo largo del año." },
+          { type: "p", text: "La fórmula básica es sencilla: potencia en kilovatios multiplicada por horas de uso da los kWh consumidos. Un aparato de 2.000 W (2 kW) funcionando a plena potencia durante media hora consume 1 kWh. Muchos aparatos, como el frigorífico o la lavadora, no funcionan a plena potencia todo el tiempo, así que el cálculo teórico solo sirve como orientación." },
+        ],
+      },
+      {
+        id: "los-que-suelen-pesar-mas",
+        heading: "Los que suelen pesar más",
+        blocks: [
+          { type: "p", text: "En términos generales, los equipos que producen calor o frío son los candidatos habituales:" },
+          { type: "ul", items: [
+            "Calefacción eléctrica, bombas de calor y aire acondicionado, si los tienes.",
+            "Termo eléctrico para el agua caliente.",
+            "Frigorífico y congelador, por funcionar sin descanso.",
+            "Lavadora, lavavajillas y secadora, sobre todo cuando calientan agua o aire.",
+            "Horno, placa de cocina y otros aparatos de cocina con resistencia.",
+          ] },
+          { type: "p", text: "Iluminación, televisores, ordenadores y pequeños aparatos suelen consumir menos de forma individual, aunque varios equipos en espera pueden sumar, como explicamos en [cómo reducir el consumo eléctrico en casa](art:reducir-consumo-electrico-en-casa)." },
+        ],
+      },
+      {
+        id: "etiqueta-energetica",
+        heading: "Qué te dice la etiqueta energética",
+        blocks: [
+          { type: "p", text: "La etiqueta energética europea clasifica muchos electrodomésticos en una escala de letras y suele indicar un consumo estimado en condiciones de ensayo normalizadas, por ejemplo por año o por cada 100 ciclos de lavado. Sirve para comparar modelos entre sí antes de comprar, pero tu consumo real variará según cómo los uses." },
+          { type: "p", text: "Si tu aparato es antiguo y no conservas la etiqueta, la placa de características (normalmente en la parte trasera o en el marco de la puerta) indica al menos la potencia máxima." },
+        ],
+      },
+      {
+        id: "como-medirlo",
+        heading: "Tres formas de comprobarlo en tu casa",
+        blocks: [
+          { type: "ol", items: [
+            "Enchufe medidor de consumo: se coloca entre el enchufe y el aparato y muestra el consumo acumulado. Déjalo varios días con aparatos de uso continuo, como el frigorífico, para obtener una cifra representativa.",
+            "Datos horarios del contador: en la web o la aplicación de tu distribuidora puedes ver el consumo por horas. Si pones la lavadora a una hora concreta, verás su efecto en esa franja.",
+            "Lectura directa del contador: apaga todo lo posible, anota la lectura, enciende un solo aparato durante un tiempo conocido y vuelve a leer. Es menos preciso, pero útil como aproximación.",
+          ] },
+          { type: "note", tone: "safety", title: "Límites del enchufe medidor", text: "Respeta la potencia máxima que indica el fabricante del medidor. No lo uses con aparatos de gran potencia conectados de forma fija (vitrocerámica, horno empotrado, termo) ni manipules el cuadro eléctrico: para eso, consulta a un instalador autorizado." },
+        ],
+      },
+      {
+        id: "que-hacer-con-los-datos",
+        heading: "Qué hacer con los datos",
+        blocks: [
+          { type: "checklist", title: "Después de medir", items: [
+            "Anoto el consumo de los tres aparatos que más gastan en mi casa.",
+            "Compruebo si alguno consume de forma anormal (frigorífico que no para, termo siempre encendido).",
+            "Ajusto hábitos: programas eco, cargas completas, horarios más baratos si mi tarifa los tiene.",
+            "Valoro la sustitución solo de aparatos muy antiguos o averiados, comparando etiquetas.",
+          ] },
+          { type: "p", text: "Cambiar un aparato que funciona bien no siempre compensa: su fabricación también tiene un coste ambiental y económico. Medir primero te ayuda a decidir con datos y no por intuición." },
+        ],
+      },
+    ],
+    related: ["reducir-consumo-electrico-en-casa", "temperatura-calefaccion-confort", "reducir-humedad-habitacion"],
+  },
+  {
+    slug: "evitar-condensacion-ventanas",
+    title: "Cómo evitar la condensación en las ventanas",
+    description:
+      "Por qué se empañan y gotean los cristales en invierno, cómo reducir la condensación con ventilación y hábitos, y cuándo es señal de un problema mayor.",
+    standfirst:
+      "Las gotas en el cristal por la mañana son un aviso: hay más humedad en el aire de la que la superficie fría puede soportar. Entender el porqué es el primer paso para corregirlo.",
+    category: "humedad-y-ventilacion",
+    tags: ["condensación", "ventanas", "ventilar", "moho"],
+    published: "2026-11-23",
+    updated: "2026-11-30",
+    image: { src: condensacion, alt: "Gotas de condensación en el interior del cristal de una ventana con luz de mañana" },
+    sections: [
+      {
+        id: "por-que-ocurre",
+        heading: "Por qué ocurre",
+        blocks: [
+          { type: "p", text: "El aire de casa contiene vapor de agua que generamos al respirar, cocinar, ducharnos o tender la ropa. Cuando ese aire templado toca una superficie fría, como el cristal de una ventana en invierno, se enfría y parte del vapor se convierte en gotas. Es el mismo fenómeno que empaña un vaso frío." },
+          { type: "p", text: "Por eso la condensación aparece sobre todo en las mañanas frías, en dormitorios con la puerta cerrada y en ventanas con cristal sencillo o marcos metálicos sin rotura de puente térmico, que están más fríos por dentro." },
+        ],
+      },
+      {
+        id: "ventilar-bien",
+        heading: "Ventila de forma breve y eficaz",
+        blocks: [
+          { type: "p", text: "La medida más efectiva es renovar el aire húmedo por aire exterior, que en invierno suele contener menos humedad aunque esté frío. Varios minutos con las ventanas abiertas de par en par, mejor si se crea corriente entre dos fachadas, renuevan el aire sin que paredes y muebles lleguen a enfriarse. Dejar una ventana entreabierta durante horas, en cambio, enfría la estancia y ventila peor." },
+          { type: "ul", items: [
+            "Ventila los dormitorios al levantarte, que es cuando más humedad acumulan.",
+            "Usa el extractor o abre la ventana mientras cocinas y después de la ducha.",
+            "Mantén la puerta del baño cerrada mientras sale el vapor y ventílalo después.",
+            "No tapes las rejillas de ventilación de la vivienda si las tiene.",
+          ] },
+        ],
+      },
+      {
+        id: "reducir-vapor",
+        heading: "Genera menos vapor en el interior",
+        blocks: [
+          { type: "ul", items: [
+            "Tiende la ropa en el exterior o en una estancia ventilada, no en el dormitorio.",
+            "Cocina con tapa y usa la campana desde el principio.",
+            "Evita llenar la casa de plantas si ya tienes problemas de humedad.",
+            "Si usas estufas de butano o queroseno, ten en cuenta que generan vapor de agua además de calor.",
+          ] },
+          { type: "note", tone: "safety", title: "Estufas de combustión", text: "Las estufas de butano, gas o queroseno necesitan ventilación para funcionar con seguridad. Nunca las uses en dormitorios ni en estancias cerradas, y sigue siempre las indicaciones del fabricante. Ante síntomas como dolor de cabeza, mareo o somnolencia, apágalas, ventila y sal de la estancia." },
+        ],
+      },
+      {
+        id: "temperatura-y-cristales",
+        heading: "Temperatura estable y superficies menos frías",
+        blocks: [
+          { type: "p", text: "Una temperatura interior estable ayuda: las estancias que se calientan y enfrían bruscamente, o que se quedan sin calefacción, condensan más. Descorre las cortinas por la mañana para que el aire templado llegue al cristal y se seque antes." },
+          { type: "p", text: "Si las ventanas tienen rendijas o cierran mal, sellarlas mejora el confort, aunque reduce la ventilación involuntaria: deberás ventilar a propósito. Lo explicamos en [cómo aislar una ventana del frío sin obras](art:aislar-ventana-del-frio-sin-obras). A largo plazo, un doble acristalamiento con buen marco reduce mucho la condensación, pero es una inversión que conviene estudiar con un profesional." },
+        ],
+      },
+      {
+        id: "cuando-preocuparse",
+        heading: "Cuándo es señal de algo más",
+        blocks: [
+          { type: "p", text: "Un poco de vaho en las mañanas más frías es normal. Conviene investigar si el agua escurre hasta el alféizar a diario, si aparecen manchas negras de moho en las juntas o en las esquinas de la pared, o si la pintura se abomba. En ese caso, revisa nuestra guía sobre [cómo reducir la humedad en una habitación y cuándo buscar ayuda](art:reducir-humedad-habitacion)." },
+          { type: "checklist", title: "Rutina contra la condensación", items: [
+            "Ventilo cada mañana varios minutos con corriente cruzada.",
+            "Seco con un paño las gotas del cristal y el marco cuando aparecen.",
+            "Uso extractor al cocinar y tras la ducha.",
+            "No tiendo ropa en los dormitorios.",
+            "Limpio el carril de la ventana y compruebo que los orificios de desagüe no estén tapados.",
+          ] },
+        ],
+      },
+    ],
+    related: ["reducir-humedad-habitacion", "aislar-ventana-del-frio-sin-obras", "temperatura-calefaccion-confort"],
+  },
+  {
+    slug: "reducir-humedad-habitacion",
+    title: "Cómo reducir la humedad en una habitación y cuándo buscar ayuda",
+    description:
+      "Cómo medir la humedad de una habitación, distinguir condensación, filtraciones y capilaridad, qué puedes hacer tú y cuándo llamar a un profesional.",
+    standfirst:
+      "Olor a cerrado, ropa que no se seca o manchas en la pared: la humedad tiene varias causas posibles, y no todas se resuelven ventilando. Saber distinguirlas evita gastar en la solución equivocada.",
+    category: "humedad-y-ventilacion",
+    tags: ["humedad", "moho", "higrómetro", "deshumidificador"],
+    published: "2026-11-26",
+    updated: "2026-12-03",
+    sections: [
+      {
+        id: "medir",
+        heading: "Mide antes de actuar",
+        blocks: [
+          { type: "p", text: "Un higrómetro, que suele venir integrado en muchos termómetros digitales domésticos, indica la humedad relativa del aire. Como referencia orientativa, en una vivienda se suele considerar confortable una humedad relativa intermedia, aproximadamente entre el 40 % y el 60 %. Valores altos de forma sostenida favorecen la condensación y el moho." },
+          { type: "p", text: "Coloca el aparato lejos de ventanas, baños y cocina, y anota las lecturas a distintas horas durante varios días. Una lectura aislada dice poco; la tendencia, mucho." },
+        ],
+      },
+      {
+        id: "tipos-de-humedad",
+        heading: "Identifica el tipo de humedad",
+        blocks: [
+          { type: "ul", items: [
+            "Condensación: aparece en superficies frías (cristales, esquinas, detrás de armarios pegados a fachadas), empeora en invierno y mejora al ventilar. Es la más habitual.",
+            "Filtración: entra agua desde fuera, por cubiertas, fachadas, terrazas o carpinterías mal selladas. Suele empeorar cuando llueve y deja manchas con cerco.",
+            "Capilaridad: el agua del terreno asciende por los muros en plantas bajas o sótanos. Se ve como una franja húmeda en la parte baja de la pared, a veces con salitre blanco.",
+            "Fugas de instalaciones: tuberías o desagües dañados. Producen manchas localizadas que no dependen del tiempo; a veces el contador de agua avanza con todos los grifos cerrados.",
+          ] },
+        ],
+      },
+      {
+        id: "que-puedes-hacer",
+        heading: "Qué puedes hacer tú",
+        blocks: [
+          { type: "p", text: "Si se trata de condensación, las medidas de [nuestra guía sobre condensación en ventanas](art:evitar-condensacion-ventanas) sirven también para el resto de la habitación. Además:" },
+          { type: "ul", items: [
+            "Separa unos centímetros los muebles y armarios de las paredes exteriores para que circule el aire.",
+            "No llenes en exceso los armarios y ábrelos de vez en cuando.",
+            "Mantén una temperatura mínima estable en las habitaciones que no usas.",
+            "Valora un deshumidificador en estancias concretas: vacía el depósito con frecuencia y no lo uses como sustituto de ventilar.",
+            "Los absorbentes de humedad de sales ayudan en espacios pequeños y cerrados, como armarios, pero su efecto en una habitación entera es limitado.",
+          ] },
+        ],
+      },
+      {
+        id: "moho",
+        heading: "Si ya hay moho",
+        blocks: [
+          { type: "p", text: "Pequeñas manchas superficiales pueden limpiarse con productos específicos antimoho, siguiendo las instrucciones del envase, con la estancia ventilada y usando guantes. Pintar encima sin resolver la causa solo oculta el problema durante un tiempo." },
+          { type: "note", tone: "safety", title: "Precauciones", text: "No mezcles productos de limpieza, especialmente lejía con amoniaco o con productos ácidos: liberan gases tóxicos. Si en casa hay personas con asma, alergias, problemas respiratorios o el sistema inmunitario debilitado, o si el moho ocupa una superficie grande, consulta con un profesional y con su médico antes de intervenir." },
+        ],
+      },
+      {
+        id: "cuando-buscar-ayuda",
+        heading: "Cuándo buscar ayuda profesional",
+        blocks: [
+          { type: "checklist", title: "Llama a un profesional si…", items: [
+            "La mancha aumenta cuando llueve o aparece en el techo bajo una terraza o cubierta.",
+            "Hay una franja húmeda en la parte baja de los muros, con salitre o pintura desconchada.",
+            "Sospechas una fuga: manchas localizadas, ruido de agua o el contador avanza sin consumo.",
+            "El moho reaparece de forma rápida pese a ventilar y limpiar.",
+            "Hay olor intenso a humedad que no desaparece.",
+          ] },
+          { type: "p", text: "Para filtraciones y capilaridad, lo adecuado es un diagnóstico de un técnico o una empresa especializada. Si vives en un piso y el origen puede estar en elementos comunes o en la vivienda de un vecino, comunícalo también a la comunidad de propietarios y revisa tu seguro de hogar." },
+        ],
+      },
+    ],
+    related: ["evitar-condensacion-ventanas", "aislar-ventana-del-frio-sin-obras", "temperatura-calefaccion-confort"],
+  },
+  {
+    slug: "aislar-ventana-del-frio-sin-obras",
+    title: "Cómo aislar una ventana del frío sin hacer obras",
+    description:
+      "Soluciones sin obras para que una ventana deje pasar menos frío: detectar corrientes, burletes, sellado, cortinas, persianas y láminas para cristales.",
+    standfirst:
+      "Una ventana que cierra mal deja escapar calor y crea corrientes molestas. Antes de pensar en cambiarla, hay varias mejoras de bajo coste que puedes hacer en una tarde.",
+    category: "aislamiento",
+    alsoIn: ["mejoras-del-hogar"],
+    tags: ["ventanas", "burletes", "corrientes de aire", "bricolaje"],
+    published: "2026-11-30",
+    updated: "2026-12-04",
+    image: { src: burlete, alt: "Mano colocando un burlete adhesivo de espuma en el marco blanco de una ventana" },
+    sections: [
+      {
+        id: "detectar-fugas",
+        heading: "Detecta por dónde entra el aire",
+        blocks: [
+          { type: "p", text: "Un día de viento, pasa la mano despacio por el contorno de la hoja y el marco: notarás las corrientes. También puedes acercar una vela o una varilla de incienso, con cuidado, y observar si la llama o el humo se mueven. Revisa especialmente las esquinas, la zona de cierre y el cajón de la persiana." },
+          { type: "note", tone: "safety", title: "Con llama, con precaución", text: "Si usas una vela, mantenla alejada de cortinas, estores y persianas, y no la dejes nunca sin vigilancia. Si prefieres no usar fuego, una tira de papel fino también sirve para ver las corrientes." },
+        ],
+      },
+      {
+        id: "burletes",
+        heading: "Burletes: para la junta entre hoja y marco",
+        blocks: [
+          { type: "p", text: "Los burletes son tiras que rellenan el hueco que queda cuando la ventana está cerrada. Los hay de espuma adhesiva (baratos y fáciles de colocar, pero menos duraderos), de goma o caucho con perfiles en forma de D, E o P según el grosor del hueco, y de cepillo para ventanas correderas." },
+          { type: "ol", items: [
+            "Limpia y seca bien la superficie del marco donde vas a pegarlo.",
+            "Mide el hueco con la ventana cerrada para elegir el grosor adecuado: si es excesivo, la ventana no cerrará bien y forzarás los herrajes.",
+            "Pega el burlete sin estirarlo, presionando a lo largo de todo el recorrido.",
+            "Comprueba que la ventana cierra sin esfuerzo y repite la prueba de corrientes.",
+          ] },
+        ],
+      },
+      {
+        id: "sellado",
+        heading: "Sellado: para las rendijas fijas",
+        blocks: [
+          { type: "p", text: "Las rendijas entre el marco y la pared, o en juntas que no se mueven, se sellan con silicona o masilla acrílica apta para exteriores o interiores según el caso. Retira antes el sellado viejo deteriorado y aplica un cordón continuo. No selles nunca las partes que deben abrirse ni los orificios de desagüe del carril de las correderas." },
+        ],
+      },
+      {
+        id: "persiana",
+        heading: "El cajón de la persiana",
+        blocks: [
+          { type: "p", text: "El cajón de la persiana suele ser un punto débil. Si es registrable desde dentro, existen kits de aislamiento con láminas o paneles que se adhieren a su interior; también conviene sellar la ranura por la que pasa la cinta con un cepillo pasacinta. Bajar la persiana al anochecer en invierno reduce las pérdidas por el cristal." },
+        ],
+      },
+      {
+        id: "textiles-y-laminas",
+        heading: "Cortinas, estores y láminas",
+        blocks: [
+          { type: "ul", items: [
+            "Cortinas gruesas o térmicas, que lleguen hasta el suelo y se cierren por la noche. Durante el día, ábrelas si da el sol.",
+            "Estores o paneles que queden lo más ajustados posible al hueco.",
+            "Láminas plásticas aislantes para cristal: crean una cámara de aire. Son una solución temporal y conviene probar primero en una ventana.",
+            "Burletes bajo puerta en la puerta de la estancia para evitar que el aire frío circule por la casa.",
+          ] },
+        ],
+      },
+      {
+        id: "ventilacion-despues",
+        heading: "Después de sellar, ventila",
+        blocks: [
+          { type: "p", text: "Al reducir las rendijas también reduces la ventilación involuntaria. Mantén la costumbre de ventilar unos minutos al día para evitar que suba la humedad, como explicamos en [cómo evitar la condensación en las ventanas](art:evitar-condensacion-ventanas)." },
+          { type: "note", tone: "safety", title: "Gas y combustión", text: "Si en la estancia o en la cocina hay una caldera, calentador o estufa de gas, o cualquier aparato de combustión, no tapes rejillas ni entradas de aire: son obligatorias para su funcionamiento seguro. Consulta a un instalador autorizado antes de sellar en esas estancias." },
+          { type: "checklist", title: "Antes de dar por terminada la ventana", items: [
+            "He localizado las corrientes y he elegido el burlete según el hueco.",
+            "La ventana cierra sin forzar los herrajes.",
+            "He sellado solo juntas fijas y he dejado libres los desagües.",
+            "He revisado el cajón de la persiana.",
+            "Mantengo la rutina diaria de ventilación.",
+          ] },
+        ],
+      },
+    ],
+    related: ["evitar-condensacion-ventanas", "temperatura-calefaccion-confort", "reducir-consumo-electrico-en-casa"],
+  },
+  {
+    slug: "temperatura-calefaccion-confort",
+    title: "A qué temperatura poner la calefacción para mantener el confort",
+    description:
+      "Cómo elegir la temperatura de la calefacción según la estancia y la hora, usar el termostato y los radiadores con criterio y ganar confort sin derroches.",
+    standfirst:
+      "No existe un número mágico válido para todas las casas. El confort depende de la persona, la ropa, la humedad y la vivienda, pero hay criterios sensatos para acertar sin pasar frío ni gastar de más.",
+    category: "calefaccion-y-climatizacion",
+    tags: ["calefacción", "termostato", "radiadores", "confort térmico"],
+    published: "2026-12-03",
+    updated: "2026-12-05",
+    image: { src: salon, alt: "Salón luminoso en invierno con radiador bajo la ventana, cortinas de lino y plantas" },
+    sections: [
+      {
+        id: "punto-de-partida",
+        heading: "Un punto de partida razonable",
+        blocks: [
+          { type: "p", text: "Muchas guías de eficiencia energética recomiendan, como orientación, temperaturas de alrededor de 19 a 21 °C durante el día en las zonas donde se hace vida, algo menos en los dormitorios por la noche y más bajas cuando la casa está vacía. Tómalo como punto de partida, no como norma: ajusta en pasos pequeños, de grado en grado, y observa cómo te sientes durante varios días." },
+          { type: "p", text: "Cada grado de más aumenta el consumo de calefacción; cuánto, depende del sistema, del aislamiento de la vivienda y del clima de tu zona. Por eso merece la pena encontrar la temperatura más baja con la que estás realmente a gusto." },
+        ],
+      },
+      {
+        id: "factores-confort",
+        heading: "El confort no es solo la temperatura del termostato",
+        blocks: [
+          { type: "ul", items: [
+            "Las paredes y ventanas frías te hacen sentir frío aunque el aire esté templado. Por eso [mejorar las ventanas](art:aislar-ventana-del-frio-sin-obras) puede permitirte bajar el termostato.",
+            "Las corrientes de aire en los pies restan mucho confort: revisa puertas y rendijas.",
+            "La humedad influye en la sensación térmica; mantenerla en valores moderados ayuda, como explicamos en [cómo reducir la humedad en una habitación](art:reducir-humedad-habitacion).",
+            "La ropa de casa, una manta en el sofá o alfombras sobre suelos fríos marcan una diferencia notable.",
+          ] },
+        ],
+      },
+      {
+        id: "termostato",
+        heading: "Usa el termostato y la programación",
+        blocks: [
+          { type: "p", text: "Un termostato programable o cronotermostato permite que la casa esté caliente cuando la usas y más fresca cuando no. Programa la calefacción para que empiece a calentar un poco antes de levantarte o de volver a casa, y para que baje al irte o a la hora de dormir." },
+          { type: "p", text: "Colócalo en una pared interior, lejos de radiadores, ventanas, sol directo y aparatos que den calor; si no, leerá temperaturas que no representan la estancia. Subirlo mucho no calienta más rápido en la mayoría de sistemas: solo hace que la casa se pase de temperatura." },
+        ],
+      },
+      {
+        id: "radiadores",
+        heading: "Radiadores: pequeñas revisiones",
+        blocks: [
+          { type: "ul", items: [
+            "No los tapes con muebles, ropa ni cubrerradiadores cerrados: bloquean la salida del calor.",
+            "Si tienen válvulas termostáticas, regula cada estancia según su uso y cierra parcialmente las que no utilices, sin dejarlas a su suerte si hay riesgo de humedad.",
+            "Si un radiador está frío por arriba y caliente por abajo, puede tener aire. Purgarlo es una tarea sencilla en muchos sistemas, pero consulta antes el manual de tu instalación o a tu instalador.",
+            "Revisa la presión de la caldera según indique su fabricante, sobre todo después de purgar.",
+          ] },
+          { type: "note", tone: "safety", title: "Mantenimiento de calderas", text: "Las calderas y otros equipos de combustión deben pasar las revisiones periódicas que exige la normativa y su fabricante, realizadas por una empresa habilitada. No manipules el interior de la caldera ni las conexiones de gas." },
+        ],
+      },
+      {
+        id: "rutina",
+        heading: "Rutina de invierno",
+        blocks: [
+          { type: "checklist", title: "Para ajustar tu calefacción", items: [
+            "Fijo una temperatura de partida y la ajusto de grado en grado.",
+            "Programo horarios según cuándo estamos en casa.",
+            "Compruebo que el termostato está bien ubicado.",
+            "Despejo radiadores y purgo si hace falta, siguiendo el manual.",
+            "Bajo persianas y cierro cortinas al anochecer; las abro si da el sol.",
+            "Ventilo unos minutos al día, preferiblemente con la calefacción al mínimo.",
+          ] },
+          { type: "p", text: "Si en casa hay bebés, personas mayores o con problemas de salud, sus necesidades de temperatura pueden ser diferentes: prioriza su confort y, si tienes dudas, consulta con su médico." },
+        ],
+      },
+    ],
+    related: ["aislar-ventana-del-frio-sin-obras", "reducir-consumo-electrico-en-casa", "evitar-condensacion-ventanas"],
+  },
+];
+
+export const sortedArticles = (): Article[] =>
+  [...ARTICLES].sort((a, b) => b.published.localeCompare(a.published));
+
+export function getArticle(slug: string): Article | undefined {
+  return ARTICLES.find((a) => a.slug === slug);
+}
+
+export function articlesInCategory(slug: string): Article[] {
+  return sortedArticles().filter((a) => a.category === slug || (a.alsoIn ?? []).includes(slug as never));
+}
+
+function blockText(b: Block): string {
+  switch (b.type) {
+    case "p":
+      return b.text;
+    case "ul":
+    case "ol":
+      return b.items.join(" ");
+    case "checklist":
+      return `${b.title} ${b.items.join(" ")}`;
+    case "note":
+      return `${b.title} ${b.text}`;
+  }
+}
+
+export function articlePlainText(a: Article): string {
+  return [a.title, a.standfirst, ...a.sections.flatMap((s) => [s.heading, ...s.blocks.map(blockText)])].join(" ");
+}
+
+/** Minutos de lectura estimados a ~200 palabras por minuto. */
+export function readingTime(a: Article): number {
+  const words = articlePlainText(a).replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").split(/\s+/).length;
+  return Math.max(1, Math.round(words / 200));
+}
+
+function normalize(s: string): string {
+  return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
+/** Búsqueda simple en el contenido local: todas las palabras deben aparecer. */
+export function searchArticles(query: string): Article[] {
+  const terms = normalize(query).split(/\s+/).filter((t) => t.length > 1);
+  if (terms.length === 0) return [];
+  return sortedArticles()
+    .map((a) => {
+      const title = normalize(a.title + " " + a.tags.join(" "));
+      const body = normalize(articlePlainText(a));
+      if (!terms.every((t) => body.includes(t) || title.includes(t))) return null;
+      const score = terms.reduce((n, t) => n + (title.includes(t) ? 3 : 1), 0);
+      return { a, score };
+    })
+    .filter((x): x is { a: Article; score: number } => x !== null)
+    .sort((x, y) => y.score - x.score)
+    .map((x) => x.a);
+}
+
+export function formatDate(iso: string): string {
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+}
