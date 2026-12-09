@@ -1,8 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArticleCard } from "@/components/site/ArticleCard";
 import { ArticleImage } from "@/components/site/ArticleImage";
-import { AdSlot } from "@/components/site/AdSlot";
-import { Newsletter } from "@/components/site/Newsletter";
 import { articlesInCategory, formatDate, readingTime, sortedArticles } from "@/content/articles";
 import { CATEGORIES, SITE, getCategory } from "@/content/site";
 import { pageHead } from "@/lib/seo";
@@ -61,8 +59,6 @@ function Home() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6"><AdSlot /></div>
-
       <section aria-labelledby="temas" className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <h2 id="temas" className="text-2xl font-bold text-primary">Explora por temas</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -76,15 +72,12 @@ function Home() {
                   {items.slice(0, 3).map((a) => (
                     <li key={a.slug}><Link to="/articulos/$slug" params={{ slug: a.slug }} className="font-medium text-primary hover:underline">{a.title}</Link></li>
                   ))}
-                  {items.length === 0 && <li className="text-sm text-muted-foreground">Nuevas guías en preparación.</li>}
                 </ul>
               </div>
             );
           })}
         </div>
       </section>
-
-      <div className="mx-auto max-w-7xl px-4 sm:px-6"><Newsletter /></div>
     </>
   );
 }
