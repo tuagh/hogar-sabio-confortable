@@ -17,6 +17,7 @@ import { Route as ContactoRouteImport } from './routes/contacto'
 import { Route as AvisoLegalRouteImport } from './routes/aviso-legal'
 import { Route as PrivacidadRouteImport } from './routes/privacidad'
 import { Route as CookiesRouteImport } from './routes/cookies'
+import { Route as CreditosImagenesRouteImport } from './routes/creditos-imagenes'
 
 const IndexRoute = IndexRouteImport.update({ id: '/', path: '/', getParentRoute: () => rootRouteImport } as any)
 const BuscarRoute = BuscarRouteImport.update({ id: '/buscar', path: '/buscar', getParentRoute: () => rootRouteImport } as any)
@@ -27,6 +28,7 @@ const ContactoRoute = ContactoRouteImport.update({ id: '/contacto', path: '/cont
 const AvisoLegalRoute = AvisoLegalRouteImport.update({ id: '/aviso-legal', path: '/aviso-legal', getParentRoute: () => rootRouteImport } as any)
 const PrivacidadRoute = PrivacidadRouteImport.update({ id: '/privacidad', path: '/privacidad', getParentRoute: () => rootRouteImport } as any)
 const CookiesRoute = CookiesRouteImport.update({ id: '/cookies', path: '/cookies', getParentRoute: () => rootRouteImport } as any)
+const CreditosImagenesRoute = CreditosImagenesRouteImport.update({ id: '/creditos-imagenes', path: '/creditos-imagenes', getParentRoute: () => rootRouteImport } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -38,6 +40,7 @@ export interface FileRoutesByFullPath {
   '/aviso-legal': typeof AvisoLegalRoute
   '/privacidad': typeof PrivacidadRoute
   '/cookies': typeof CookiesRoute
+  '/creditos-imagenes': typeof CreditosImagenesRoute
 }
 export interface FileRoutesByTo extends FileRoutesByFullPath {}
 export interface FileRoutesById extends FileRoutesByFullPath {
@@ -45,10 +48,10 @@ export interface FileRoutesById extends FileRoutesByFullPath {
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies'
+  fullPaths: '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies' | '/creditos-imagenes'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies'
-  id: '__root__' | '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies'
+  to: '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies' | '/creditos-imagenes'
+  id: '__root__' | '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies' | '/creditos-imagenes'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -61,6 +64,7 @@ export interface RootRouteChildren {
   AvisoLegalRoute: typeof AvisoLegalRoute
   PrivacidadRoute: typeof PrivacidadRoute
   CookiesRoute: typeof CookiesRoute
+  CreditosImagenesRoute: typeof CreditosImagenesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -73,7 +77,8 @@ declare module '@tanstack/react-router' {
     '/contacto': { id: '/contacto'; path: '/contacto'; fullPath: '/contacto'; preLoaderRoute: typeof ContactoRouteImport; parentRoute: typeof rootRouteImport }
     '/aviso-legal': { id: '/aviso-legal'; path: '/aviso-legal'; fullPath: '/aviso-legal'; preLoaderRoute: typeof AvisoLegalRouteImport; parentRoute: typeof rootRouteImport }
     '/privacidad': { id: '/privacidad'; path: '/privacidad'; fullPath: '/privacidad'; preLoaderRoute: typeof PrivacidadRouteImport; parentRoute: typeof rootRouteImport }
-    '/cookies': { id: '/cookies'; path: '/cookies'; fullPath: '/cookies'; preLoaderRoute: typeof CookiesRouteImport; parentRoute: typeof rootRouteImport }
+    '/cookies': { id: '/cookies'; path: '/cookies'; fullPath: '/cookies'; preLoaderRoute: typeof CookiesRouteImport; parentRoute: () => rootRouteImport }
+    '/creditos-imagenes': { id: '/creditos-imagenes'; path: '/creditos-imagenes'; fullPath: '/creditos-imagenes'; preLoaderRoute: typeof CreditosImagenesRouteImport; parentRoute: typeof rootRouteImport }
   }
 }
 
@@ -87,6 +92,7 @@ const rootRouteChildren: RootRouteChildren = {
   AvisoLegalRoute,
   PrivacidadRoute,
   CookiesRoute,
+  CreditosImagenesRoute,
 }
 export const routeTree = rootRouteImport._addFileChildren(rootRouteChildren)._addFileTypes<FileRouteTypes>()
 
