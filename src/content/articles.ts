@@ -456,6 +456,94 @@ export const ARTICLES: Article[] = [
     ],
     related: ["aislar-ventana-del-frio-sin-obras", "reducir-consumo-electrico-en-casa", "evitar-condensacion-ventanas"],
   },
+
+  {
+    slug: "como-entender-factura-luz",
+    title: "Cómo entender la factura de la luz: qué pagas y dónde puedes ahorrar",
+    description:
+      "Aprende a leer una factura de electricidad en España: potencia contratada, energía consumida, horarios, servicios e impuestos, con consejos para revisarla.",
+    standfirst:
+      "La factura de la luz puede parecer complicada, pero casi todo se entiende separando dos ideas: lo que pagas por tener potencia disponible y lo que pagas por la electricidad que consumes.",
+    category: "ahorro-energetico",
+    tags: ["factura de la luz", "potencia contratada", "kWh", "ahorro eléctrico"],
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    sections: [
+      {
+        id: "antes-de-empezar",
+        heading: "Antes de mirar los importes: identifica tu contrato",
+        blocks: [
+          { type: "p", text: "Busca el periodo facturado, la empresa comercializadora, el tipo de tarifa y la potencia contratada. La comercializadora es la empresa que te factura y con la que puedes gestionar cambios de contrato. La distribuidora, en cambio, se ocupa de la red, el contador y la lectura; no la eliges libremente. La CNMC explica esta diferencia en su guía para consumidores." },
+          { type: "p", text: "Comprueba también si tienes una tarifa con precio fijo, precios distintos por franjas horarias o un precio que cambia según el mercado. No puedes decidir cuándo ahorrar si no sabes cómo se calcula el precio de la energía en tu contrato." },
+        ],
+      },
+      {
+        id: "termino-potencia",
+        heading: "1. Potencia contratada: una parte fija",
+        blocks: [
+          { type: "p", text: "La potencia se mide en kilovatios (kW) y representa la capacidad que tienes contratada para utilizar varios aparatos a la vez. En la factura suele aparecer como término de potencia. Se calcula según los kW contratados, los días facturados y el precio correspondiente." },
+          { type: "p", text: "Esta parte se paga aunque durante esos días hayas consumido muy poca electricidad. Por eso, si tienes más potencia de la que necesitas, podrías estar pagando de más. Pero reducirla demasiado puede hacer que salte el limitador cuando coincidan varios aparatos." },
+          { type: "ul", items: [
+            "Consulta en la factura las potencias contratadas en los periodos punta y valle, si aparecen por separado.",
+            "Revisa los datos de potencia máxima demandada en el área de clientes de tu distribuidora.",
+            "Piensa qué aparatos utilizas simultáneamente: horno, vitrocerámica, termo, calefacción eléctrica, etc.",
+            "Antes de pedir un cambio, comprueba posibles costes y las condiciones con tu comercializadora.",
+          ] },
+          { type: "note", tone: "info", title: "No reduzcas la potencia a ciegas", text: "La potencia adecuada depende de la instalación y de los aparatos de la vivienda. Usa los datos históricos y evita elegir una cifra solo porque sea la más baja." },
+        ],
+      },
+      {
+        id: "energia-consumida",
+        heading: "2. Energía consumida: los kWh",
+        blocks: [
+          { type: "p", text: "La energía consumida se mide en kilovatios hora (kWh). Es la electricidad que realmente has utilizado durante el periodo. El coste se obtiene multiplicando los kWh por el precio que corresponda según tu contrato y, si los hay, los distintos tramos horarios." },
+          { type: "p", text: "Por ejemplo, si tu casa consume más electricidad porque utilizas un calefactor, un termo eléctrico o una secadora, aumentará esta parte de la factura. Para localizar qué aparatos pesan más, puedes seguir nuestra guía sobre [cómo comprobar el consumo de los electrodomésticos](art:electrodomesticos-que-mas-consumen)." },
+          { type: "p", text: "Compara los kWh de facturas de periodos parecidos, no solo el importe en euros. Si el precio de la energía ha cambiado, la factura puede subir aunque hayas consumido lo mismo. También conviene comparar periodos con una duración similar." },
+        ],
+      },
+      {
+        id: "horarios-y-otros-conceptos",
+        heading: "3. Horarios, servicios y otros conceptos",
+        blocks: [
+          { type: "p", text: "Si tu contrato tiene discriminación horaria, verás el consumo repartido en periodos, normalmente punta, llano y valle. Los horarios concretos dependen de la tarifa y del calendario aplicable. Mover lavadoras o lavavajillas a horas más económicas solo ayuda si tu contrato realmente ofrece precios diferentes por hora." },
+          { type: "p", text: "Revisa también si aparecen alquiler del contador, servicios de mantenimiento, seguros u otros conceptos adicionales. Comprueba si los has contratado, cuánto cuestan y si tienen permanencia o condiciones de cancelación. No confundas estos servicios con el suministro eléctrico en sí." },
+          { type: "p", text: "La factura puede incluir además peajes, cargos, impuestos y otros conceptos regulados. Sus importes y tipos pueden cambiar, así que no conviene utilizar porcentajes antiguos como si fueran permanentes. La CNMC ofrece información para entender los componentes de la factura en cnmc.es." },
+        ],
+      },
+      {
+        id: "pasos-para-revisar",
+        heading: "4. Cómo revisar tu factura en diez minutos",
+        blocks: [
+          { type: "checklist", title: "Lista rápida", items: [
+            "Compruebo las fechas del periodo facturado y los días incluidos.",
+            "Anoto los kWh consumidos y los comparo con el periodo anterior.",
+            "Localizo la potencia contratada y reviso si se ajusta a mis necesidades.",
+            "Identifico si mi precio cambia según la hora o es el mismo todo el día.",
+            "Reviso servicios adicionales, alquiler del contador e impuestos.",
+            "Guardo la factura y consulto los datos horarios si necesito investigar un consumo elevado.",
+          ] },
+          { type: "p", text: "Si no entiendes un concepto, consulta primero el apartado de ayuda de tu comercializadora o la información para consumidores de la CNMC. Para comparar ofertas, utiliza el comparador oficial de la CNMC y revisa las condiciones completas, no solo el precio anunciado." },
+        ],
+      },
+      {
+        id: "donde-ahorrar",
+        heading: "5. Dónde puedes intentar ahorrar",
+        blocks: [
+          { type: "ul", items: [
+            "Si la potencia parece excesiva, estudia los datos de demanda antes de solicitar un cambio.",
+            "Si pagas precios diferentes por hora, desplaza algunos consumos flexibles a los periodos más baratos.",
+            "Reduce los kWh que no necesitas con hábitos sencillos y revisando los aparatos de mayor consumo.",
+            "Comprueba si pagas servicios adicionales que no utilizas y consulta cómo cancelarlos si procede.",
+            "Compara tu contrato periódicamente, prestando atención a revisiones de precio, permanencias y servicios incluidos.",
+          ] },
+          { type: "p", text: "Puedes empezar por [reducir el consumo eléctrico en casa sin perder comodidad](art:reducir-consumo-electrico-en-casa). Recuerda que una factura más baja no depende de un único truco: hay que distinguir entre consumo, potencia y precio contratado." },
+          { type: "note", tone: "info", title: "Una última precaución", text: "No compartas públicamente una factura completa: puede incluir tu nombre, dirección, CUPS y otros datos personales. Si pides ayuda para interpretarla, oculta primero esa información." },
+        ],
+      },
+    ],
+    related: ["reducir-consumo-electrico-en-casa", "electrodomesticos-que-mas-consumen", "temperatura-calefaccion-confort"],
+  },
+
 ];
 
 export const sortedArticles = (): Article[] =>
