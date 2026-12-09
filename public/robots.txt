@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://hogar-sabio-confortable.gkn7gths7p.workers.dev/sitemap.xml
+Sitemap: https://hogareficiente.netlify.app/sitemap.xml
