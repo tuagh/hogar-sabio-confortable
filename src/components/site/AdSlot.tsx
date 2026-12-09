@@ -1,15 +1,7 @@
 /**
- * Hueco reservado para publicidad futura (p. ej. Google AdSense tras su aprobación).
- * No muestra anuncios: solo reserva espacio para evitar saltos de maquetación.
+ * Los espacios publicitarios permanecen ocultos hasta integrar una plataforma real
+ * y disponer de la aprobación y el consentimiento necesarios.
  */
-export function AdSlot({ size = "banner", className = "" }: { size?: "banner" | "box"; className?: string }) {
-  return (
-    <aside
-      aria-label="Espacio publicitario"
-      data-ad-slot={size}
-      className={`flex items-center justify-center rounded-md border border-dashed border-border bg-muted/50 text-xs uppercase tracking-[0.18em] text-muted-foreground ${size === "banner" ? "min-h-[100px]" : "min-h-[250px]"} ${className}`}
-    >
-      Espacio publicitario
-    </aside>
-  );
+export function AdSlot() {
+  return null;
 }
