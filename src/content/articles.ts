@@ -544,6 +544,89 @@ export const ARTICLES: Article[] = [
     related: ["reducir-consumo-electrico-en-casa", "electrodomesticos-que-mas-consumen", "temperatura-calefaccion-confort"],
   },
 
+
+  {
+    slug: "como-elegir-potencia-contratada",
+    title: "Cómo saber si tienes demasiada potencia contratada en casa",
+    description:
+      "Aprende qué significa la potencia contratada, dónde consultar la potencia máxima que necesitas y qué revisar antes de pedir una reducción.",
+    standfirst:
+      "La potencia contratada influye en una parte fija de la factura. Revisar tus datos puede ayudarte a saber si tienes margen para ajustarla, pero bajarla sin comprobarlo puede provocar cortes.",
+    category: "ahorro-energetico",
+    tags: ["potencia contratada", "factura de la luz", "kW", "ahorro"],
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    image: {
+      src: "https://commons.wikimedia.org/wiki/Special:FilePath/Electric_meter.jpg",
+      alt: "Contador eléctrico doméstico en un edificio residencial",
+    },
+    sections: [
+      {
+        id: "que-es",
+        heading: "Qué es la potencia contratada",
+        blocks: [
+          { type: "p", text: "La potencia contratada, medida en kilovatios (kW), indica la cantidad de electricidad que puedes utilizar al mismo tiempo. No es lo mismo que la energía consumida, que se mide en kilovatios hora (kWh): la potencia se relaciona con cuántos aparatos funcionan simultáneamente y la energía con cuánto tiempo los utilizas." },
+          { type: "p", text: "En las viviendas con tarifa 2.0TD puedes tener una potencia contratada para el periodo punta y otra para el valle. Estos datos aparecen en la factura, normalmente en el apartado de datos del contrato o en el término de potencia. Para entender el resto de conceptos, consulta [nuestra guía para leer la factura de la luz](art:como-entender-factura-luz)." },
+        ],
+      },
+      {
+        id: "como-saber",
+        heading: "Cómo saber si tienes más potencia de la necesaria",
+        blocks: [
+          { type: "p", text: "No basta con mirar la potencia contratada y decidir que es alta. Lo útil es compararla con la potencia máxima que realmente has demandado. La CNMC indica que las personas consumidoras con potencia igual o inferior a 15 kW pueden consultar estos máximos en la factura y en el área de clientes de su distribuidora." },
+          { type: "ol", items: [
+            "Busca en tus facturas la potencia contratada en los periodos punta y valle.",
+            "Localiza la potencia máxima demandada durante el último año, si aparece en la factura.",
+            "Si no la encuentras, entra en el área de clientes de tu distribuidora o consulta tus datos en Datadis (datadis.es).",
+            "Compara los máximos registrados con la potencia que tienes contratada y observa si existe un margen constante.",
+          ] },
+          { type: "p", text: "La herramienta «Entiende tu factura» de la CNMC también permite visualizar la potencia contratada y la demandada. Puedes encontrarla en cnmc.es, dentro del apartado de consumidores de energía." },
+        ],
+      },
+      {
+        id: "por-que-salta",
+        heading: "Por qué puede saltar la luz si te quedas corto",
+        blocks: [
+          { type: "p", text: "Si conectas varios aparatos potentes al mismo tiempo —por ejemplo, horno, placa, lavadora y termo eléctrico— puedes superar la potencia disponible. En una instalación doméstica habitual, el control de potencia puede interrumpir el suministro hasta que desconectes algún aparato y restablezcas el servicio." },
+          { type: "ul", items: [
+            "Observa qué aparatos estaban funcionando cuando se produjo el corte.",
+            "Evita poner en marcha a la vez varios equipos de gran potencia si la instalación va justa.",
+            "No manipules el cuadro eléctrico ni los elementos precintados del contador.",
+          ] },
+          { type: "note", tone: "info", title: "No busques la potencia más baja posible", text: "El objetivo es ajustar la potencia a tus necesidades reales, no reducirla al mínimo. Si en casa hay equipos eléctricos importantes o necesidades especiales, tenlo en cuenta antes de cambiar el contrato." },
+        ],
+      },
+      {
+        id: "antes-de-cambiar",
+        heading: "Qué debes revisar antes de solicitar un cambio",
+        blocks: [
+          { type: "ul", items: [
+            "Comprueba los máximos de potencia de varios meses y no tomes la decisión por un único día.",
+            "Ten en cuenta los aparatos que utilizas en invierno y en verano: la demanda puede variar según la estación.",
+            "Revisa si tienes potencias distintas en punta y valle y si te conviene mantener esa diferencia.",
+            "Pregunta a tu comercializadora si el cambio tiene algún coste y cuáles son las condiciones aplicables.",
+          ] },
+          { type: "p", text: "La solicitud se tramita con la comercializadora, aunque los datos de medida los facilita la distribuidora. Según la información de la CNMC, la potencia se puede modificar con carácter general una vez cada doce meses; consulta las condiciones de tu contrato antes de solicitarlo." },
+        ],
+      },
+      {
+        id: "resumen",
+        heading: "Resumen: comprueba antes de tocar nada",
+        blocks: [
+          { type: "checklist", title: "Tu revisión rápida", items: [
+            "He localizado la potencia contratada en mi factura.",
+            "He consultado la potencia máxima demandada del último año.",
+            "He tenido en cuenta los aparatos que pueden funcionar a la vez.",
+            "He comprobado si tengo dos potencias diferentes por horario.",
+            "He preguntado a mi comercializadora por las condiciones y posibles costes.",
+          ] },
+          { type: "p", text: "Si los datos muestran que tienes margen, puedes valorar una reducción informada. Si no lo tienes claro, pide a tu comercializadora que te explique las opciones antes de aceptar un cambio. Para seguir revisando la factura, vuelve a [la guía para entender sus conceptos](art:como-entender-factura-luz)." },
+        ],
+      },
+    ],
+    related: ["como-entender-factura-luz", "reducir-consumo-electrico-en-casa", "electrodomesticos-que-mas-consumen"],
+  },
+
 ];
 
 export const sortedArticles = (): Article[] =>
