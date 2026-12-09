@@ -468,6 +468,10 @@ export const ARTICLES: Article[] = [
     tags: ["factura de la luz", "potencia contratada", "kWh", "ahorro eléctrico"],
     published: "2026-12-09",
     updated: "2026-12-09",
+    image: {
+      src: "https://commons.wikimedia.org/wiki/Special:FilePath/20151210E_electricity_bill_2015.jpg",
+      alt: "Factura de electricidad en papel con los conceptos del suministro",
+    },
     sections: [
       {
         id: "antes-de-empezar",
