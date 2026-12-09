@@ -29,6 +29,7 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2">
             <li><Link to="/sobre-nosotros" className="text-primary-foreground/85 hover:underline">Sobre nosotros</Link></li>
             <li><Link to="/contacto" className="text-primary-foreground/85 hover:underline">Contacto</Link></li>
+            <li><Link to="/creditos-imagenes" className="text-primary-foreground/85 hover:underline">Créditos de imágenes</Link></li>
             <li><Link to="/aviso-legal" className="text-primary-foreground/85 hover:underline">Aviso legal</Link></li>
             <li><Link to="/privacidad" className="text-primary-foreground/85 hover:underline">Política de privacidad</Link></li>
             <li><Link to="/cookies" className="text-primary-foreground/85 hover:underline">Política de cookies</Link></li>
