@@ -20,6 +20,7 @@ export const ARTICLES: Article[] = [
     tags: ["factura de la luz", "hábitos", "consumo en espera", "iluminación"],
     published: "2026-11-16",
     updated: "2026-12-01",
+    image: { src: salon, alt: "Salón luminoso y confortable con luz natural y radiador bajo la ventana" },
     sections: [
       {
         id: "empieza-por-la-factura",
@@ -247,6 +248,7 @@ export const ARTICLES: Article[] = [
     tags: ["humedad", "moho", "higrómetro", "deshumidificador"],
     published: "2026-11-26",
     updated: "2026-12-03",
+    image: { src: condensacion, alt: "Ventana con gotas de condensación en el cristal" },
     sections: [
       {
         id: "medir",
