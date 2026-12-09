@@ -1,0 +1,101 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { pageHead } from "@/lib/seo";
+
+export const Route = createFileRoute("/creditos-imagenes")({
+  head: () => pageHead({
+    title: "Créditos de imágenes",
+    description: "Autores, fuentes y licencias de las imágenes utilizadas en Hogar Eficiente.",
+    path: "/creditos-imagenes",
+  }),
+  component: CreditsPage,
+});
+
+const credits = [
+  {
+    title: "Bombilla LED de bajo consumo",
+    author: "Beendy234",
+    license: "CC0 1.0 (dedicación al dominio público)",
+    source: "https://commons.wikimedia.org/wiki/File:Led_light_bulb.jpg",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+  },
+  {
+    title: "Cocina con electrodomésticos modernos",
+    author: "Shixart1985",
+    license: "Creative Commons Attribution 2.0 Generic (CC BY 2.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+  },
+  {
+    title: "Condensación en una ventana",
+    author: "Doggo19292",
+    license: "Dominio público, según declaración del autor",
+    source: "https://commons.wikimedia.org/wiki/File:Windowcondensation.jpg",
+  },
+  {
+    title: "Higrómetro analógico",
+    author: "CambridgeBayWeather (atribución indicada por Wikimedia Commons)",
+    license: "Dominio público, según declaración del autor",
+    source: "https://commons.wikimedia.org/wiki/File:Indoor_hygrometer.JPG",
+  },
+  {
+    title: "Sellado alrededor del marco de una ventana",
+    author: "Oregon Department of Transportation",
+    license: "Creative Commons Attribution 2.0 Generic (CC BY 2.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Window_Seal_(5981333909).jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+  },
+  {
+    title: "Radiador con termostato",
+    author: "FrankenBeer",
+    license: "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Radiator_with_thermostat_and_heat_cost_allocator.jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+  },
+  {
+    title: "Contador eléctrico doméstico",
+    author: "NellieBly",
+    license: "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Electric_meter.jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+  },
+  {
+    title: "Factura de electricidad en papel",
+    author: "Rakoon",
+    license: "CC0 1.0 (dedicación al dominio público)",
+    source: "https://commons.wikimedia.org/wiki/File:20151210E_electricity_bill_2015.jpg",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+  },
+];
+
+function CreditsPage() {
+  return (
+    <article className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+      <nav aria-label="Ruta de navegación" className="text-sm text-muted-foreground">
+        <Link to="/" className="hover:text-primary">Inicio</Link> / <span aria-current="page">Créditos de imágenes</span>
+      </nav>
+      <header className="mt-8 max-w-3xl">
+        <p className="text-sm font-semibold uppercase tracking-[0.16em] text-secondary">Transparencia</p>
+        <h1 className="mt-3 text-4xl font-extrabold text-primary sm:text-5xl">Créditos de imágenes</h1>
+        <p className="mt-5 text-lg text-muted-foreground">
+          Estas son las atribuciones y licencias registradas para las imágenes utilizadas en los artículos de Hogar Eficiente. Consulta siempre la ficha original para conocer las condiciones de cada archivo.
+        </p>
+      </header>
+      <ol className="mt-10 space-y-6">
+        {credits.map((item, index) => (
+          <li key={item.source} className="rounded-lg border border-border bg-card p-5">
+            <h2 className="font-semibold text-primary">{index + 1}. {item.title}</h2>
+            <p className="mt-2 text-sm text-muted-foreground">Autor: {item.author}</p>
+            <p className="mt-1 text-sm text-muted-foreground">Licencia: {item.license}</p>
+            <p className="mt-3 text-sm">
+              <a href={item.source} target="_blank" rel="noreferrer" className="font-medium text-primary underline underline-offset-2">Ver archivo original en Wikimedia Commons</a>
+              {item.licenseUrl && <> · <a href={item.licenseUrl} target="_blank" rel="noreferrer" className="font-medium text-primary underline underline-offset-2">Consultar licencia</a></>}
+            </p>
+          </li>
+        ))}
+      </ol>
+      <p className="mt-8 text-sm text-muted-foreground">
+        Si una ficha original cambia o detectas una atribución incorrecta, prevalece la información y licencia publicada por el titular en la fuente original.
+      </p>
+    </article>
+  );
+}
