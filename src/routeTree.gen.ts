@@ -77,7 +77,7 @@ declare module '@tanstack/react-router' {
     '/contacto': { id: '/contacto'; path: '/contacto'; fullPath: '/contacto'; preLoaderRoute: typeof ContactoRouteImport; parentRoute: typeof rootRouteImport }
     '/aviso-legal': { id: '/aviso-legal'; path: '/aviso-legal'; fullPath: '/aviso-legal'; preLoaderRoute: typeof AvisoLegalRouteImport; parentRoute: typeof rootRouteImport }
     '/privacidad': { id: '/privacidad'; path: '/privacidad'; fullPath: '/privacidad'; preLoaderRoute: typeof PrivacidadRouteImport; parentRoute: typeof rootRouteImport }
-    '/cookies': { id: '/cookies'; path: '/cookies'; fullPath: '/cookies'; preLoaderRoute: typeof CookiesRouteImport; parentRoute: () => rootRouteImport }
+    '/cookies': { id: '/cookies'; path: '/cookies'; fullPath: '/cookies'; preLoaderRoute: typeof CookiesRouteImport; parentRoute: typeof rootRouteImport }
     '/creditos-imagenes': { id: '/creditos-imagenes'; path: '/creditos-imagenes'; fullPath: '/creditos-imagenes'; preLoaderRoute: typeof CreditosImagenesRouteImport; parentRoute: typeof rootRouteImport }
   }
 }
