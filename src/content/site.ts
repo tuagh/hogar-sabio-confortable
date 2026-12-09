@@ -17,8 +17,7 @@ export type CategorySlug =
   | "ahorro-energetico"
   | "humedad-y-ventilacion"
   | "aislamiento"
-  | "calefaccion-y-climatizacion"
-  | "mejoras-del-hogar";
+  | "calefaccion-y-climatizacion";
 
 export interface Category {
   slug: CategorySlug;
@@ -50,12 +49,6 @@ export const CATEGORIES: Category[] = [
     name: "Calefacción y climatización",
     description:
       "Temperaturas de confort, uso del termostato, radiadores y aire acondicionado con criterio y sin derroches.",
-  },
-  {
-    slug: "mejoras-del-hogar",
-    name: "Mejoras del hogar",
-    description:
-      "Pequeños cambios y reparaciones que mejoran el confort diario de la vivienda y que puedes plantearte sin una reforma.",
   },
 ];
 
