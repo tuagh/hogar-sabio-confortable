@@ -13,6 +13,11 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as BuscarRouteImport } from './routes/buscar'
 import { Route as ArticulosSlugRouteImport } from './routes/articulos.$slug'
 import { Route as CategoriaSlugRouteImport } from './routes/categoria.$slug'
+import { Route as SobreNosotrosRouteImport } from './routes/sobre-nosotros'
+import { Route as ContactoRouteImport } from './routes/contacto'
+import { Route as AvisoLegalRouteImport } from './routes/aviso-legal'
+import { Route as PrivacidadRouteImport } from './routes/privacidad'
+import { Route as CookiesRouteImport } from './routes/cookies'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,12 +39,32 @@ const CategoriaSlugRoute = CategoriaSlugRouteImport.update({
   path: '/categoria/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SobreNosotrosRoute = SobreNosotrosRouteImport.update({ id: '/sobre-nosotros', path: '/sobre-nosotros', getParentRoute: () => rootRouteImport } as any)
+const ContactoRoute = ContactoRouteImport.update({ id: '/contacto', path: '/contacto', getParentRoute: () => rootRouteImport } as any)
+const AvisoLegalRoute = AvisoLegalRouteImport.update({ id: '/aviso-legal', path: '/aviso-legal', getParentRoute: () => rootRouteImport } as any)
+const PrivacidadRoute = PrivacidadRouteImport.update({ id: '/privacidad', path: '/privacidad', getParentRoute: () => rootRouteImport } as any)
+const CookiesRoute = CookiesRouteImport.update({ id: '/cookies', path: '/cookies', getParentRoute: () => rootRouteImport } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/buscar': typeof BuscarRoute
   '/articulos/$slug': typeof ArticulosSlugRoute
   '/categoria/$slug': typeof CategoriaSlugRoute
+  '/sobre-nosotros': typeof SobreNosotrosRoute
+  '/contacto': typeof ContactoRoute
+  '/aviso-legal': typeof AvisoLegalRoute
+  '/privacidad': typeof PrivacidadRoute
+  '/cookies': typeof CookiesRoute
+  '/sobre-nosotros': typeof SobreNosotrosRoute
+  '/contacto': typeof ContactoRoute
+  '/aviso-legal': typeof AvisoLegalRoute
+  '/privacidad': typeof PrivacidadRoute
+  '/cookies': typeof CookiesRoute
+  '/sobre-nosotros': typeof SobreNosotrosRoute
+  '/contacto': typeof ContactoRoute
+  '/aviso-legal': typeof AvisoLegalRoute
+  '/privacidad': typeof PrivacidadRoute
+  '/cookies': typeof CookiesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -56,10 +81,10 @@ export interface FileRoutesById {
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug'
+  fullPaths: '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug'
-  id: '__root__' | '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug'
+  to: '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies'
+  id: '__root__' | '/' | '/buscar' | '/articulos/$slug' | '/categoria/$slug' | '/sobre-nosotros' | '/contacto' | '/aviso-legal' | '/privacidad' | '/cookies'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -67,6 +92,11 @@ export interface RootRouteChildren {
   BuscarRoute: typeof BuscarRoute
   ArticulosSlugRoute: typeof ArticulosSlugRoute
   CategoriaSlugRoute: typeof CategoriaSlugRoute
+  SobreNosotrosRoute: typeof SobreNosotrosRoute
+  ContactoRoute: typeof ContactoRoute
+  AvisoLegalRoute: typeof AvisoLegalRoute
+  PrivacidadRoute: typeof PrivacidadRoute
+  CookiesRoute: typeof CookiesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -99,6 +129,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CategoriaSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sobre-nosotros': { id: '/sobre-nosotros', path: '/sobre-nosotros', fullPath: '/sobre-nosotros', preLoaderRoute: typeof SobreNosotrosRouteImport, parentRoute: typeof rootRouteImport }
+    '/contacto': { id: '/contacto', path: '/contacto', fullPath: '/contacto', preLoaderRoute: typeof ContactoRouteImport, parentRoute: typeof rootRouteImport }
+    '/aviso-legal': { id: '/aviso-legal', path: '/aviso-legal', fullPath: '/aviso-legal', preLoaderRoute: typeof AvisoLegalRouteImport, parentRoute: typeof rootRouteImport }
+    '/privacidad': { id: '/privacidad', path: '/privacidad', fullPath: '/privacidad', preLoaderRoute: typeof PrivacidadRouteImport, parentRoute: typeof rootRouteImport }
+    '/cookies': { id: '/cookies', path: '/cookies', fullPath: '/cookies', preLoaderRoute: typeof CookiesRouteImport, parentRoute: typeof rootRouteImport }
   }
 }
 
@@ -107,6 +142,11 @@ const rootRouteChildren: RootRouteChildren = {
   BuscarRoute: BuscarRoute,
   ArticulosSlugRoute: ArticulosSlugRoute,
   CategoriaSlugRoute: CategoriaSlugRoute,
+  SobreNosotrosRoute: SobreNosotrosRoute,
+  ContactoRoute: ContactoRoute,
+  AvisoLegalRoute: AvisoLegalRoute,
+  PrivacidadRoute: PrivacidadRoute,
+  CookiesRoute: CookiesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
