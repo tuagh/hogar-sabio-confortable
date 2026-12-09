@@ -10,7 +10,7 @@ export const SITE = {
   author: "Equipo Hogar Eficiente",
   locale: "es_ES",
   /** Ej.: "https://www.tudominio.es" — rellenar al conectar el dominio. */
-  url: "",
+  url: "https://hogar-sabio-confortable.gkn7gths7p.workers.dev",
 } as const;
 
 export type CategorySlug =
