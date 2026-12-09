@@ -1,8 +1,4 @@
 import type { Article, Block } from "./types";
-import electro from "@/assets/electrodomesticos.webp";
-import condensacion from "@/assets/ventana-condensacion.webp";
-import burlete from "@/assets/ventana-burlete.webp";
-import salon from "@/assets/hero-salon.webp";
 
 /**
  * Artículos del sitio. Para añadir uno nuevo, copia un objeto, cambia el slug
@@ -20,7 +16,7 @@ export const ARTICLES: Article[] = [
     tags: ["factura de la luz", "hábitos", "consumo en espera", "iluminación"],
     published: "2026-11-16",
     updated: "2026-12-01",
-    image: { src: salon, alt: "Salón luminoso y confortable con luz natural y radiador bajo la ventana" },
+    image: { src: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Led_light_bulb.jpg", alt: "Bombilla LED de bajo consumo" },
     sections: [
       {
         id: "empieza-por-la-factura",
@@ -104,7 +100,7 @@ export const ARTICLES: Article[] = [
     tags: ["electrodomésticos", "etiqueta energética", "medir consumo", "contador"],
     published: "2026-11-20",
     updated: "2026-11-28",
-    image: { src: electro, alt: "Rincón de cocina con lavadora y un enchufe medidor de consumo sobre la encimera" },
+    image: { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg/1280px-Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg", alt: "Cocina luminosa equipada con electrodomésticos modernos" },
     sections: [
       {
         id: "potencia-y-tiempo",
@@ -176,7 +172,7 @@ export const ARTICLES: Article[] = [
     tags: ["condensación", "ventanas", "ventilar", "moho"],
     published: "2026-11-23",
     updated: "2026-11-30",
-    image: { src: condensacion, alt: "Gotas de condensación en el interior del cristal de una ventana con luz de mañana" },
+    image: { src: "https://upload.wikimedia.org/wikipedia/commons/0/07/Windowcondensation.jpg", alt: "Cristal de una ventana cubierto de condensación" },
     sections: [
       {
         id: "por-que-ocurre",
@@ -248,7 +244,7 @@ export const ARTICLES: Article[] = [
     tags: ["humedad", "moho", "higrómetro", "deshumidificador"],
     published: "2026-11-26",
     updated: "2026-12-03",
-    image: { src: condensacion, alt: "Ventana con gotas de condensación en el cristal" },
+    image: { src: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Indoor_hygrometer.JPG", alt: "Higrómetro analógico para medir la humedad ambiental" },
     sections: [
       {
         id: "medir",
@@ -321,7 +317,7 @@ export const ARTICLES: Article[] = [
     tags: ["ventanas", "burletes", "corrientes de aire", "bricolaje"],
     published: "2026-11-30",
     updated: "2026-12-04",
-    image: { src: burlete, alt: "Mano colocando un burlete adhesivo de espuma en el marco blanco de una ventana" },
+    image: { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Window_Seal_%285981333909%29.jpg/1280px-Window_Seal_%285981333909%29.jpg", alt: "Sellado de una junta alrededor del marco de una ventana" },
     sections: [
       {
         id: "detectar-fugas",
@@ -399,7 +395,7 @@ export const ARTICLES: Article[] = [
     tags: ["calefacción", "termostato", "radiadores", "confort térmico"],
     published: "2026-12-03",
     updated: "2026-12-05",
-    image: { src: salon, alt: "Salón luminoso en invierno con radiador bajo la ventana, cortinas de lino y plantas" },
+    image: { src: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Radiator_with_thermostat_and_heat_cost_allocator.jpg", alt: "Radiador doméstico con válvula termostática" },
     sections: [
       {
         id: "punto-de-partida",
