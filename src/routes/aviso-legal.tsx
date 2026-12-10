@@ -13,9 +13,10 @@ function LegalPage() {
       <nav aria-label="Ruta de navegación" className="text-sm text-muted-foreground"><Link to="/" className="hover:text-primary">Inicio</Link> / <span aria-current="page">Aviso legal</span></nav>
       <header className="mt-8"><h1 className="text-4xl font-extrabold text-primary">Aviso legal</h1><p className="mt-4 text-sm text-muted-foreground">Última actualización: 10 de diciembre de 2026</p></header>
       <div className="prose-article mt-8">
-        <p><strong>Información pendiente:</strong> la identificación legal del titular y los medios de contacto directo deben completarse antes de considerar este aviso definitivo o mantener una actividad económica plenamente operativa.</p>
         <h2>1. Titularidad y objeto</h2>
-        <p>Este sitio, denominado {SITE.name}, es un proyecto editorial titularidad de una persona física. Nombre o denominación legal: <strong>[PENDIENTE DE COMPLETAR]</strong>. Domicilio y dirección de contacto: <strong>[PENDIENTE DE COMPLETAR]</strong>. Correo electrónico u otro medio de comunicación directa: <strong>[PENDIENTE DE COMPLETAR]</strong>.</p>
+        <p>Este sitio web, denominado ${SITE.name}, es titularidad de Jérôme Morro Escalas, NIF 45693519V.</p>
+        <p>Domicilio: Carrer Joan Coromines, Marina Manresa, 07400 Alcúdia, Mallorca, Illes Balears, España.</p>
+        <p>Correo electrónico de contacto: jeromemorroesc@icloud.com.</p>
         <p>Publica contenidos divulgativos sobre ahorro energético, confort y mantenimiento doméstico. La información se ofrece con carácter general y no constituye asesoramiento técnico, jurídico ni profesional individualizado.</p>
         <h2>2. Condiciones de uso</h2><p>La persona usuaria se compromete a utilizar el sitio de forma lícita, sin perjudicar su funcionamiento ni vulnerar derechos de terceros. Los contenidos pueden actualizarse, corregirse o retirarse cuando sea necesario.</p>
         <h2>3. Propiedad intelectual</h2><p>Los textos, elementos gráficos y demás materiales originales del sitio están protegidos por la normativa aplicable. No se autoriza su reproducción o explotación fuera de los límites legales sin permiso de sus titulares. Las marcas y materiales de terceros pertenecen a sus respectivos propietarios.</p>
