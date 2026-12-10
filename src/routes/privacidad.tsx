@@ -12,11 +12,11 @@ function PrivacyPage() {
       <nav aria-label="Ruta de navegación" className="text-sm text-muted-foreground"><Link to="/" className="hover:text-primary">Inicio</Link> / <span aria-current="page">Privacidad</span></nav>
       <header className="mt-8"><h1 className="text-4xl font-extrabold text-primary">Política de privacidad</h1><p className="mt-4 text-sm text-muted-foreground">Última actualización: 10 de diciembre de 2026</p></header>
       <div className="prose-article mt-8">
-        <p><strong>Información pendiente de completar:</strong> antes de activar el formulario públicamente deben incorporarse la identidad legal y los datos de contacto del responsable, y verificarse las condiciones y configuración de los proveedores utilizados. Esta página describe los tratamientos previstos, pero no debe considerarse una auditoría técnica completa.</p>
+        <p>Esta política informa sobre el tratamiento de datos personales en Hogar Eficiente. Los datos de identificación y contacto del responsable se facilitan a continuación; la configuración técnica de proveedores y servicios externos debe revisarse periódicamente para mantener esta información actualizada.</p>
 
         <h2>1. Responsable del tratamiento</h2>
-        <p>Responsable: persona física titular de Hogar Eficiente. Nombre y apellidos legales: <strong>[PENDIENTE DE COMPLETAR]</strong>.</p>
-        <p>Dirección postal a efectos legales y canal directo para cuestiones de privacidad: <strong>[PENDIENTE DE COMPLETAR]</strong>. Estos datos deben facilitarse de forma segura por el titular y revisarse antes de publicar la versión definitiva.</p>
+        <p>Responsable: Jérôme Morro Escalas. NIF: 45693519V.</p>
+        <p>Domicilio: Carrer Joan Coromines, Marina Manresa, 07400 Alcúdia, Mallorca, Illes Balears, España. Correo electrónico de contacto y privacidad: jeromemorroesc@icloud.com.</p>
 
         <h2>2. Datos que se pueden tratar</h2>
         <p>Si se activa el formulario de contacto, se podrán tratar el nombre (opcional), la dirección de correo electrónico y el contenido del mensaje. También pueden tratarse datos técnicos asociados a la conexión y a la prevención del spam, como registros de acceso o dirección IP, por los proveedores que prestan y protegen el servicio.</p>
@@ -37,7 +37,7 @@ function PrivacyPage() {
         <p>También deben revisarse los servicios externos cargados por la web y, si se activa publicidad o analítica, incorporarse la información específica de esos tratamientos antes de que comiencen.</p>
 
         <h2>6. Derechos</h2>
-        <p>Cuando se cumplan los requisitos legales, puedes solicitar el acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad de tus datos. Para ello debe habilitarse un canal directo y efectivo: <strong>[CANAL DE PRIVACIDAD PENDIENTE DE CONFIGURAR]</strong>. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD).</p>
+        <p>Cuando se cumplan los requisitos legales, puedes solicitar el acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad de tus datos escribiendo a jeromemorroesc@icloud.com. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD).</p>
 
         <h2>7. Seguridad y gestión de mensajes</h2>
         <p>El acceso a los mensajes recibidos debe limitarse a quien necesite gestionarlos. El responsable debe revisar periódicamente los envíos legítimos y la carpeta de spam, exportar únicamente cuando sea necesario y eliminar los datos cuando ya no deban conservarse. No deben compartirse públicamente los mensajes ni sus datos personales.</p>
