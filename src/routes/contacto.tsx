@@ -18,8 +18,9 @@ function ContactPage() {
     event.preventDefault();
     if (status === "sending") return;
 
+    const form = event.currentTarget;
     setStatus("sending");
-    const formData = new FormData(event.currentTarget);
+    const formData = new FormData(form);
     const body = new URLSearchParams();
     formData.forEach((value, key) => body.append(key, String(value)));
 
@@ -31,7 +32,7 @@ function ContactPage() {
       });
 
       if (!response.ok) throw new Error("No se pudo enviar el formulario.");
-      event.currentTarget.reset();
+      form.reset();
       setStatus("success");
     } catch {
       setStatus("error");
@@ -124,7 +125,7 @@ function ContactPage() {
               className="mt-1 size-4 accent-primary"
             />
             <label htmlFor="contact-privacy" className="text-sm text-muted-foreground">
-              He leído la <Link to="/privacidad" className="font-semibold text-primary underline">política de privacidad</Link> y entiendo cómo se tratará la información que envío.
+              He leído la <Link to="/privacidad" className="font-semibold text-primary underline">información de privacidad</Link>.
             </label>
           </div>
 
@@ -147,6 +148,9 @@ function ContactPage() {
             </p>
           )}
         </form>
+        <p className="mt-5 text-xs leading-relaxed text-muted-foreground">
+          Los datos se utilizarán para gestionar y responder a tu mensaje. El nombre es opcional; el correo y el mensaje son necesarios para poder contestar. El proveedor de alojamiento del formulario es Netlify. Consulta la <Link to="/privacidad" className="underline">política de privacidad</Link> para más información. La identidad y el canal de contacto del responsable están pendientes de completar antes de activar el formulario públicamente.
+        </p>
       </section>
 
       <p className="mt-8 text-sm text-muted-foreground">
