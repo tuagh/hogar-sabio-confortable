@@ -79,77 +79,35 @@ function ContactPage() {
 
           <div>
             <label htmlFor="contact-name" className="mb-2 block text-sm font-semibold">Nombre (opcional)</label>
-            <input
-              id="contact-name"
-              name="name"
-              type="text"
-              autoComplete="name"
-              maxLength={100}
-              className="w-full rounded-md border border-border bg-background px-4 py-3 text-foreground"
-            />
+            <input id="contact-name" name="name" type="text" autoComplete="name" maxLength={100} className="w-full rounded-md border border-border bg-background px-4 py-3 text-foreground" />
           </div>
 
           <div>
             <label htmlFor="contact-email" className="mb-2 block text-sm font-semibold">Correo electrónico</label>
-            <input
-              id="contact-email"
-              name="email"
-              type="email"
-              autoComplete="email"
-              required
-              maxLength={254}
-              className="w-full rounded-md border border-border bg-background px-4 py-3 text-foreground"
-            />
+            <input id="contact-email" name="email" type="email" autoComplete="email" required maxLength={254} className="w-full rounded-md border border-border bg-background px-4 py-3 text-foreground" />
           </div>
 
           <div>
             <label htmlFor="contact-message" className="mb-2 block text-sm font-semibold">Mensaje</label>
-            <textarea
-              id="contact-message"
-              name="message"
-              required
-              minLength={10}
-              maxLength={5000}
-              rows={6}
-              className="w-full resize-y rounded-md border border-border bg-background px-4 py-3 text-foreground"
-            />
+            <textarea id="contact-message" name="message" required minLength={10} maxLength={5000} rows={6} className="w-full resize-y rounded-md border border-border bg-background px-4 py-3 text-foreground" />
           </div>
 
           <div className="flex items-start gap-3">
-            <input
-              id="contact-privacy"
-              name="privacy-acknowledgement"
-              type="checkbox"
-              value="accepted"
-              required
-              className="mt-1 size-4 accent-primary"
-            />
+            <input id="contact-privacy" name="privacy-acknowledgement" type="checkbox" value="accepted" required className="mt-1 size-4 accent-primary" />
             <label htmlFor="contact-privacy" className="text-sm text-muted-foreground">
               He leído la <Link to="/privacidad" className="font-semibold text-primary underline">información de privacidad</Link>.
             </label>
           </div>
 
-          <button
-            type="submit"
-            disabled={status === "sending"}
-            className="rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-60"
-          >
+          <button type="submit" disabled={status === "sending"} className="rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-60">
             {status === "sending" ? "Enviando…" : "Enviar mensaje"}
           </button>
 
-          {status === "success" && (
-            <p role="status" className="text-sm font-medium text-green-700">
-              Tu mensaje se ha enviado correctamente. Gracias por ayudarnos a mejorar.
-            </p>
-          )}
-          {status === "error" && (
-            <p role="alert" className="text-sm font-medium text-destructive">
-              No hemos podido enviar el mensaje. Inténtalo de nuevo más tarde.
-            </p>
-          )}
+          {status === "success" && <p role="status" className="text-sm font-medium text-green-700">Tu mensaje se ha enviado correctamente. Gracias por ayudarnos a mejorar.</p>}
+          {status === "error" && <p role="alert" className="text-sm font-medium text-destructive">No hemos podido enviar el mensaje. Inténtalo de nuevo más tarde.</p>}
         </form>
         <p className="mt-5 text-xs leading-relaxed text-muted-foreground">
-          Los datos se utilizarán para gestionar y responder a tu mensaje. El nombre es opcional; el correo y el mensaje son necesarios para poder contestar. El proveedor de alojamiento del formulario es Netlify. Consulta la <Link to="/privacidad" className="underline">política de privacidad</Link> para más información. La identidad y el canal de contacto del responsable están pendientes de completar antes de activar el formulario públicamente.
+          Los datos se utilizarán para gestionar y responder a tu mensaje. El nombre es opcional; el correo y el mensaje son necesarios para poder contestar. El proveedor de alojamiento del formulario es Netlify. Consulta la <Link to="/privacidad" className="underline">política de privacidad</Link> para más información.
         </p>
       </section>
 
