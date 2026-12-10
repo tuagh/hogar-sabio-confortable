@@ -630,8 +630,6 @@ export const ARTICLES: Article[] = [
     ],
     related: ["como-entender-factura-luz", "reducir-consumo-electrico-en-casa", "electrodomesticos-que-mas-consumen"],
   },
-,
-
   {
     slug: "como-mantener-la-casa-fresca-en-verano",
     title: "Cómo mantener la casa fresca en verano sin disparar el aire acondicionado",
