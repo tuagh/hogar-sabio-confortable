@@ -14,7 +14,7 @@ function LegalPage() {
       <header className="mt-8"><h1 className="text-4xl font-extrabold text-primary">Aviso legal</h1><p className="mt-4 text-sm text-muted-foreground">Última actualización: 10 de diciembre de 2026</p></header>
       <div className="prose-article mt-8">
         <h2>1. Titularidad y objeto</h2>
-        <p>Este sitio web, denominado ${SITE.name}, es titularidad de Jérôme Morro Escalas, NIF 45693519V.</p>
+        <p>Este sitio web, denominado {SITE.name}, es titularidad de Jérôme Morro Escalas, NIF 45693519V.</p>
         <p>Domicilio: Carrer Joan Coromines, 13, Marina Manresa, 07400 Alcúdia, Mallorca, Illes Balears, España.</p>
         <p>Correo electrónico de contacto: jeromemorroesc@icloud.com.</p>
         <p>Publica contenidos divulgativos sobre ahorro energético, confort y mantenimiento doméstico. La información se ofrece con carácter general y no constituye asesoramiento técnico, jurídico ni profesional individualizado.</p>
