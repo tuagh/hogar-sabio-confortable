@@ -125,11 +125,7 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="es">
       <head>
         <HeadContent />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8828120711594449"
-          crossOrigin="anonymous"
-        />
+        {/* AdSense is intentionally not loaded until the consent flow is configured and tested. */}
       </head>
       <body>
         {children}
