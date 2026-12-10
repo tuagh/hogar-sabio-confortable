@@ -630,7 +630,69 @@ export const ARTICLES: Article[] = [
     ],
     related: ["como-entender-factura-luz", "reducir-consumo-electrico-en-casa", "electrodomesticos-que-mas-consumen"],
   },
+,
 
+  {
+    slug: "como-mantener-la-casa-fresca-en-verano",
+    title: "Cómo mantener la casa fresca en verano sin disparar el aire acondicionado",
+    description: "Medidas para reducir el calor en casa: persianas, ventilación nocturna, toldos, ventiladores y uso eficiente del aire acondicionado.",
+    standfirst: "Antes de bajar más el termostato, conviene impedir que el calor entre y aprovechar las horas frescas. Estas medidas ayudan a mejorar el confort y a usar menos refrigeración.",
+    category: "calefaccion-y-climatizacion",
+    tags: ["calor en casa", "verano", "ventilador", "aire acondicionado", "protección solar"],
+    published: "2026-12-10", updated: "2026-12-10",
+    image: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Deckenventilator.jpg?width=1280", alt: "Ventilador de techo instalado en una habitación" },
+    sections: [
+      { id: "evita-calor", heading: "Evita que el sol caliente la vivienda", blocks: [
+        { type: "p", text: "La primera medida suele ser controlar la radiación solar. Baja persianas, toldos o estores exteriores en las horas de más sol, sobre todo en ventanas orientadas al este y al oeste. Una protección exterior detiene parte de la radiación antes de que atraviese el vidrio." },
+        { type: "ul", items: ["Mantén cerradas ventanas y protecciones solares durante las horas más calurosas si fuera hace más calor que dentro.", "Da prioridad a toldos, persianas y contraventanas en las fachadas expuestas.", "Reduce el uso de horno y otros aparatos que desprenden calor en las horas centrales.", "No tapes rejillas de ventilación ni modifiques sistemas obligatorios."] }
+      ]},
+      { id: "ventilar", heading: "Ventila cuando el aire exterior esté más fresco", blocks: [
+        { type: "p", text: "Abre ventanas a primera hora y por la noche cuando la temperatura exterior sea inferior a la interior. Crea ventilación cruzada si es seguro. Cuando la calle siga más caliente, vuelve a cerrar y proteger la vivienda." },
+        { type: "note", tone: "info", title: "No hay un horario universal", text: "En noches muy cálidas o húmedas, el aire exterior puede no refrescar la casa. Compara la temperatura interior y exterior y prioriza siempre la seguridad y la calidad del aire." }
+      ]},
+      { id: "ventilador-aire", heading: "Ventilador o aire acondicionado: cuándo usar cada uno", blocks: [
+        { type: "p", text: "Un ventilador mueve el aire y aumenta la evaporación del sudor: mejora la sensación térmica, pero no enfría la habitación. Puede bastar con calor moderado; apágalo al salir porque normalmente refresca a las personas, no la estancia." },
+        { type: "p", text: "Si utilizas aire acondicionado, ajusta una temperatura razonable y no fijes el mínimo pensando que enfriará antes. El IDAE propone 26 °C o más como referencia general, adaptándola a la humedad, actividad y salud de quienes viven en casa. Limpia los filtros según el fabricante. Consulta las [recomendaciones del IDAE](https://idae.es/ahorra-energia/recomendaciones-para-el-ahorro-energetico-en-hogares) y, para el invierno, [cómo ajustar la calefacción](art:temperatura-calefaccion-confort)." }
+      ]},
+      { id: "mejoras", heading: "Si la casa sigue acumulando calor", blocks: [
+        { type: "p", text: "Si el calor persiste incluso de noche, revisa el aislamiento de cubierta y fachadas, las sombras exteriores y las infiltraciones. Una evaluación energética puede ayudar a priorizar mejoras. En una vivienda alquilada, consulta al propietario antes de instalar elementos fijos." },
+        { type: "p", text: "El coste depende de orientación, dimensiones y tipo de protección. Empieza por medidas reversibles; para toldos, carpinterías o aislamiento pide varios presupuestos y comprueba permisos de comunidad o municipio." },
+        { type: "checklist", title: "Rutina para los días calurosos", items: ["Bajo toldos y persianas antes del sol directo.", "Ventilo cuando el exterior está más fresco.", "Uso ventilador solo en estancias ocupadas.", "Limpio los filtros del aire acondicionado según el manual."] }
+      ]}
+    ],
+    related: ["temperatura-calefaccion-confort", "aislar-ventana-del-frio-sin-obras", "evitar-condensacion-ventanas"]
+  },
+  {
+    slug: "ahorrar-agua-caliente-ducha-termo",
+    title: "Cómo ahorrar energía con el agua caliente: ducha, grifos y termo eléctrico",
+    description: "Consejos para gastar menos agua y energía en la ducha y el termo: caudal, temperatura, aislamiento y mantenimiento seguro.",
+    standfirst: "El agua caliente requiere energía cada vez que la calentamos. Ajustar el caudal, evitar pérdidas y revisar el termo puede reducir el consumo sin renunciar a una ducha cómoda.",
+    category: "ahorro-energetico",
+    tags: ["agua caliente", "termo eléctrico", "ducha", "ahorro de agua", "ACS"],
+    published: "2026-12-10", updated: "2026-12-10",
+    image: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Shower_head.JPG?width=1280", alt: "Cabezal de ducha doméstico" },
+    sections: [
+      { id: "consumo", heading: "Por qué el agua caliente influye en la factura", blocks: [
+        { type: "p", text: "La energía sirve para elevar la temperatura del agua y, en los sistemas con acumulación, compensar las pérdidas de calor del depósito y las tuberías. El gasto depende del número de personas, duración de las duchas, caudal, temperatura de entrada, equipo y tarifa." },
+        { type: "p", text: "El IDAE indica que una ducha suele requerir bastante menos agua y energía que un baño. La diferencia real depende del volumen utilizado y de cómo se caliente el agua." }
+      ]},
+      { id: "ducha", heading: "Reduce el agua sin perder comodidad", blocks: [
+        { type: "ul", items: ["Acorta unos minutos la ducha si actualmente es larga.", "Instala un cabezal eficiente compatible con la presión y el calentador.", "Cierra el grifo mientras te enjabonas o cepillas los dientes.", "Repara goteos y fugas: también se pierde agua ya calentada.", "Valora aireadores y grifos termostáticos si vas a renovar la grifería."] },
+        { type: "p", text: "Puedes medir el caudal con un recipiente graduado y un cronómetro antes de comprar accesorios. Un caudal excesivamente bajo puede resultar incómodo o no ser adecuado para algunos calentadores." }
+      ]},
+      { id: "termo", heading: "Cómo usar un termo eléctrico con criterio", blocks: [
+        { type: "p", text: "Consulta el manual para conocer el ajuste recomendado, la programación y el mantenimiento. No bajes la temperatura de forma arbitraria: el control sanitario frente a Legionella depende del diseño, acumulación y régimen de funcionamiento. Si tienes dudas, pide orientación profesional." },
+        { type: "ul", items: ["Programa el calentamiento para adaptarlo a los horarios solo si el equipo permite hacerlo con seguridad.", "Comprueba si depósito y tuberías accesibles están aislados; no cubras controles ni conexiones.", "No manipules válvulas de seguridad, conexiones eléctricas ni el interior del termo.", "Ante fugas, ruidos anómalos o disparos eléctricos, deja de usarlo y llama a un técnico."] },
+        { type: "note", tone: "safety", title: "Precaución sanitaria y eléctrica", text: "No existe una temperatura única adecuada para todos los termos e instalaciones. Sigue el manual y las indicaciones de mantenimiento; cualquier modificación eléctrica o hidráulica debe hacerla personal cualificado." }
+      ]},
+      { id: "costes", heading: "Qué mejoras cuestan poco y cuándo renovar", blocks: [
+        { type: "p", text: "Los cambios de hábitos no requieren inversión. Los cabezales y aireadores suelen ser pequeñas compras, con precios variables según caudal y materiales. Aislar tuberías accesibles puede ser económico en materiales, aunque el acceso y la instalación cambian el coste." },
+        { type: "p", text: "Cambiar un termo que funciona no siempre compensa. Compara etiqueta energética, capacidad, pérdidas estáticas, consumo declarado y coste total de instalación, incluida la retirada del antiguo equipo. Consulta las [recomendaciones del IDAE](https://idae.es/ahorra-energia/recomendaciones-para-el-ahorro-energetico-en-hogares) y [cómo entender la factura](art:como-entender-factura-luz)." },
+        { type: "checklist", title: "Revisión rápida", items: ["Mido el caudal de la ducha.", "Compruebo si hay goteos.", "Reviso manual y programación del termo.", "Compruebo el aislamiento accesible.", "Comparo costes antes de sustituir el equipo."] }
+      ]}
+    ],
+    related: ["como-entender-factura-luz", "electrodomesticos-que-mas-consumen", "reducir-consumo-electrico-en-casa"]
+  },
 ];
 
 export const sortedArticles = (): Article[] =>
