@@ -16,7 +16,7 @@ function PrivacyPage() {
 
         <h2>1. Responsable del tratamiento</h2>
         <p>Responsable: Jérôme Morro Escalas. NIF: 45693519V.</p>
-        <p>Domicilio: Carrer Joan Coromines, Marina Manresa, 07400 Alcúdia, Mallorca, Illes Balears, España. Correo electrónico de contacto y privacidad: jeromemorroesc@icloud.com.</p>
+        <p>Domicilio: Carrer Joan Coromines, 13, Marina Manresa, 07400 Alcúdia, Mallorca, Illes Balears, España. Correo electrónico de contacto y privacidad: jeromemorroesc@icloud.com.</p>
 
         <h2>2. Datos que se pueden tratar</h2>
         <p>Si se activa el formulario de contacto, se podrán tratar el nombre (opcional), la dirección de correo electrónico y el contenido del mensaje. También pueden tratarse datos técnicos asociados a la conexión y a la prevención del spam, como registros de acceso o dirección IP, por los proveedores que prestan y protegen el servicio.</p>
