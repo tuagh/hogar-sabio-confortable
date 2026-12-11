@@ -9,7 +9,8 @@ export type Block =
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] }
   | { type: "checklist"; title: string; items: string[] }
-  | { type: "note"; tone: "info" | "safety"; title: string; text: string };
+  | { type: "note"; tone: "info" | "safety"; title: string; text: string }
+  | { type: "image"; src: string; alt: string; caption?: string };
 
 export interface Section {
   id: string;
