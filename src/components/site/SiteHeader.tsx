@@ -40,14 +40,14 @@ export function SiteHeader() {
           <form role="search" onSubmit={onSearch} className="hidden items-center md:flex">
             <label htmlFor="q-header" className="sr-only">Buscar artículos</label>
             <input id="q-header" name="q" type="search" placeholder="Buscar artículos…" className="w-52 rounded-l-md border border-input bg-card px-3 py-2 text-sm focus:outline-2 focus:outline-ring" />
-            <button type="submit" className="rounded-r-md border border-l-0 border-input bg-primary px-3 py-2 text-primary-foreground" aria-label="Buscar">
+            <button type="submit" className="min-h-11 min-w-11 rounded-r-md border border-l-0 border-input bg-primary px-3 py-2 text-primary-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring" aria-label="Buscar">
               <Search className="h-4 w-4" aria-hidden="true" />
             </button>
           </form>
-          <Link to="/buscar" search={{ q: "" }} className="rounded-md p-2 text-primary md:hidden" aria-label="Buscar artículos">
+          <Link to="/buscar" search={{ q: "" }} className="flex min-h-11 min-w-11 items-center justify-center rounded-md p-2 text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:hidden" aria-label="Buscar artículos">
             <Search className="h-5 w-5" aria-hidden="true" />
           </Link>
-          <button type="button" className="rounded-md p-2 text-primary lg:hidden" aria-expanded={open} aria-controls="menu-movil" onClick={() => setOpen((o) => !o)}>
+          <button type="button" className="flex min-h-11 min-w-11 items-center justify-center rounded-md p-2 text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring lg:hidden" aria-expanded={open} aria-controls="menu-movil" onClick={() => setOpen((o) => !o)}>
             {open ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
             <span className="sr-only">{open ? "Cerrar menú" : "Abrir menú"}</span>
           </button>
