@@ -815,6 +815,8 @@ function blockText(b: Block): string {
       return `${b.title} ${b.items.join(" ")}`;
     case "note":
       return `${b.title} ${b.text}`;
+    case "image":
+      return b.caption ?? b.alt;
   }
 }
 
