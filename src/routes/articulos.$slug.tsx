@@ -39,6 +39,7 @@ export const Route = createFileRoute("/articulos/$slug")({
 function BlockView({ b }: { b: Block }) {
   switch (b.type) {
     case "p": return <p><RichText text={b.text} /></p>;
+    case "image": return <figure className="my-8"><img src={b.src} alt={b.alt} loading="lazy" decoding="async" className="w-full rounded-lg object-cover" /><figcaption className="mt-2 text-center text-sm text-muted-foreground">{b.caption}</figcaption></figure>;
     case "ul": return <ul>{b.items.map((i) => <li key={i}><RichText text={i} /></li>)}</ul>;
     case "ol": return <ol>{b.items.map((i) => <li key={i}><RichText text={i} /></li>)}</ol>;
     case "checklist":

@@ -691,7 +691,107 @@ export const ARTICLES: Article[] = [
     ],
     related: ["como-entender-factura-luz", "electrodomesticos-que-mas-consumen", "reducir-consumo-electrico-en-casa"]
   },
-];
+
+  {
+    slug: "usar-aire-acondicionado-eficientemente",
+    title: "Cómo usar el aire acondicionado de forma eficiente sin pasar calor",
+    description: "Ajustes de temperatura, ventilación, filtros y hábitos para mejorar el confort con aire acondicionado y evitar un consumo eléctrico innecesario.",
+    standfirst: "No hace falta poner el termostato al mínimo para notar alivio. La temperatura elegida, el uso de persianas y el mantenimiento del equipo influyen en el confort y en la electricidad que consume.",
+    category: "calefaccion-y-climatizacion",
+    tags: ["aire acondicionado", "refrigeración", "filtros", "confort térmico"],
+    published: "2026-12-11",
+    updated: "2026-12-11",
+    image: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Split_interni_condizionatori.jpg?width=1280", alt: "Unidad interior de aire acondicionado tipo split instalada en una estancia" },
+    sections: [
+      { id: "temperatura", heading: "Elige una temperatura razonable", blocks: [
+        { type: "p", text: "El IDAE recomienda ajustar la refrigeración a 26 °C o más, siempre que resulte confortable y se adapte a las condiciones de la vivienda y de las personas que la ocupan. No conviertas el mando en una carrera por alcanzar la temperatura más baja: seleccionar 18 °C no hace que el equipo enfríe más rápido, pero puede prolongar el funcionamiento y provocar frío excesivo." },
+        { type: "p", text: "La sensación térmica también depende de la humedad, la ropa, la actividad y el movimiento del aire. Si tienes dudas sobre el ajuste de calefacción en los meses fríos, consulta [nuestra guía de temperatura de calefacción](art:temperatura-calefaccion-confort)." }
+      ]},
+      { id: "evita-calor", heading: "Reduce el calor antes de encenderlo", blocks: [
+        { type: "ul", items: [
+          "Baja toldos y persianas en las horas de más sol, especialmente en ventanas orientadas al sur y al oeste.",
+          "Cierra puertas y ventanas mientras funciona el equipo, pero ventila cuando el exterior esté más fresco.",
+          "Apaga luces y aparatos que desprendan calor cuando no sean necesarios.",
+          "Usa ventiladores para mover el aire: pueden mejorar la sensación de confort con un consumo generalmente bajo.",
+          "Evita colocar muebles o cortinas delante de la unidad interior, porque dificultan la circulación del aire."
+        ]},
+        { type: "p", text: "En viviendas con buena ventilación nocturna, abrir a primera hora de la mañana o por la noche puede ayudar a expulsar el calor acumulado. Cierra después cuando la temperatura exterior empiece a subir." }
+      ]},
+      { id: "filtros", heading: "Limpia los filtros y cuida el equipo", blocks: [
+        { type: "p", text: "Los filtros acumulan polvo y pelusas. Revisa el manual del fabricante para conocer la frecuencia y el procedimiento de limpieza: en muchos equipos domésticos se pueden retirar, limpiar con cuidado y volver a colocar una vez secos. No uses productos agresivos ni pongas en marcha el aparato con filtros húmedos." },
+        { type: "p", text: "Mantén despejada la entrada y salida de aire de las unidades. La unidad exterior también necesita espacio para expulsar calor; no la tapes ni bloquees sus rejillas." },
+        { type: "note", tone: "safety", title: "Cuándo llamar a un técnico", text: "Si enfría mucho menos que antes, gotea de forma anormal, hace ruidos nuevos o muestra errores, consulta el manual y contacta con un profesional. No manipules el circuito frigorífico ni intentes rellenar refrigerante por tu cuenta." }
+      ]},
+      { id: "modo-y-programacion", heading: "Aprovecha los modos y la programación", blocks: [
+        { type: "ul", items: [
+          "Usa el modo refrigeración cuando necesites bajar la temperatura; el modo deshumidificación puede ser útil en ciertas condiciones, pero no sustituye a ventilar ni siempre consume menos.",
+          "Activa el temporizador si sabes cuándo vas a llegar o salir, sin dejar el equipo funcionando en habitaciones vacías.",
+          "Dirige las lamas para evitar que el chorro de aire dé directamente sobre las personas.",
+          "Si el equipo tiene modo automático o eco, comprueba en el manual cómo regula la temperatura y el ventilador."
+        ]},
+        { type: "p", text: "El consumo real depende del aislamiento, el tamaño de la estancia, la temperatura exterior, la orientación y el estado del aparato. Compara tus propios datos de consumo antes y después de cambiar hábitos; puedes apoyarte en [cómo consultar tu factura de luz](art:como-entender-factura-luz)." }
+      ]},
+      { id: "lista", heading: "Lista rápida antes de encenderlo", blocks: [
+        { type: "checklist", title: "Una rutina sencilla", items: [
+          "Bajo toldos o persianas antes de que entre el sol directo.",
+          "Cierro puertas y ventanas mientras refrigero.",
+          "Ajusto el termostato a una temperatura confortable, sin extremos.",
+          "Compruebo que los filtros estén limpios y secos.",
+          "Evito obstáculos delante de las unidades.",
+          "Apago o programo el equipo cuando la estancia queda vacía."
+        ]}
+      ]}
+    ],
+    related: ["como-mantener-la-casa-fresca-en-verano", "temperatura-calefaccion-confort", "reducir-consumo-electrico-en-casa"]
+  },
+  {
+    slug: "ventilar-casa-en-invierno-sin-perder-calor",
+    title: "Cómo ventilar la casa en invierno sin perder demasiado calor",
+    description: "Cuándo abrir las ventanas en invierno, cuánto tiempo ventilar y cómo renovar el aire sin enfriar paredes y muebles ni favorecer la humedad.",
+    standfirst: "En invierno también hay que renovar el aire interior. La clave es ventilar de forma breve y eficaz, y aprovechar el momento adecuado para no enfriar innecesariamente la vivienda.",
+    category: "humedad-y-ventilacion",
+    tags: ["ventilación", "invierno", "calidad del aire", "humedad"],
+    published: "2026-12-11",
+    updated: "2026-12-11",
+    image: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Open_window.jpg?width=1280", alt: "Ventana abierta para renovar el aire de una habitación" },
+    sections: [
+      { id: "por-que-ventilar", heading: "Por qué hay que ventilar incluso cuando hace frío", blocks: [
+        { type: "p", text: "Al respirar, cocinar, ducharnos y secar ropa añadimos vapor de agua y otros contaminantes al aire interior. Si no se renueva, pueden acumularse humedad, olores y partículas. Ventilar ayuda a mejorar la calidad del aire y a controlar la condensación, aunque no soluciona por sí sola una filtración o un problema constructivo." },
+        { type: "p", text: "Si aparecen gotas en los cristales, manchas o moho, consulta también [cómo evitar la condensación en las ventanas](art:evitar-condensacion-ventanas) y [cómo reducir la humedad de una habitación](art:reducir-humedad-habitacion)." }
+      ]},
+      { id: "momento", heading: "Elige el momento y ventila de forma breve", blocks: [
+        { type: "p", text: "El IDAE aconseja abrir las ventanas unos pocos minutos en invierno para renovar el aire y minimizar la pérdida de calor. Como pauta práctica, ventila cuando la calefacción esté apagada o reducida y, si es posible, crea una corriente abriendo ventanas en lados opuestos durante un intervalo corto. Después, cierra bien antes de volver a calentar." },
+        { type: "image", src: "https://commons.wikimedia.org/wiki/Special:FilePath/Open_Window_01.png?width=1000", alt: "Ilustración sencilla de una ventana abierta", caption: "Una apertura breve y eficaz permite renovar el aire sin dejar la ventana entreabierta durante horas." },
+        { type: "p", text: "El tiempo exacto depende del tamaño de la vivienda, el número de personas, el viento y el tipo de ventanas. No existe una duración universal: observa cómo se renueva el aire y sigue las instrucciones de cualquier sistema de ventilación mecánica instalado." }
+      ]},
+      { id: "habitos", heading: "Reduce la humedad que generas dentro", blocks: [
+        { type: "ul", items: [
+          "Enciende la campana extractora al cocinar y mantenla el tiempo necesario después.",
+          "Usa el extractor del baño durante y después de la ducha si la vivienda dispone de él.",
+          "Evita secar grandes cantidades de ropa en dormitorios; si no tienes alternativa, elige una estancia ventilada.",
+          "Mantén libres las rejillas de ventilación y no las tapes para evitar corrientes.",
+          "Abre las cortinas durante el día para aprovechar el sol y ciérralas por la noche para reducir la sensación de superficie fría."
+        ]},
+        { type: "note", tone: "safety", title: "No bloquees la ventilación obligatoria", text: "Si tienes aparatos de combustión, rejillas permanentes o un sistema de ventilación diseñado para funcionar continuamente, no los anules ni modifiques. Sigue las instrucciones del fabricante y consulta a un profesional si notas problemas de tiro, olores de combustión o síntomas como mareo y dolor de cabeza." }
+      ]},
+      { id: "calefaccion", heading: "Coordina la ventilación con la calefacción", blocks: [
+        { type: "p", text: "Evita dejar una ventana inclinada o entreabierta durante horas con la calefacción encendida: puede enfriar paredes y muebles y aumentar las pérdidas de calor. Es preferible una renovación breve, cerrar bien y después recuperar la temperatura de confort." },
+        { type: "p", text: "Ajusta la calefacción a los horarios reales de uso y evita cambios extremos. En [nuestra guía sobre temperatura de calefacción](art:temperatura-calefaccion-confort) encontrarás pautas para combinar confort y consumo." }
+      ]},
+      { id: "rutina", heading: "Rutina sencilla para los días fríos", blocks: [
+        { type: "checklist", title: "Cada día", items: [
+          "Ventilo brevemente las estancias ocupadas, especialmente dormitorios por la mañana.",
+          "Uso extractores o campana cuando genero vapor.",
+          "Compruebo que las rejillas no estén obstruidas.",
+          "Cierro las ventanas antes de volver a encender la calefacción.",
+          "Vigilo si aparecen condensación persistente, manchas o malos olores."
+        ]},
+        { type: "p", text: "Si la humedad o el moho persisten pese a ventilar y reducir el vapor, busca la causa antes de comprar un deshumidificador o tapar la mancha. Puede haber una filtración, un puente térmico o un fallo de ventilación que requiera diagnóstico profesional." }
+      ]}
+    ],
+    related: ["evitar-condensacion-ventanas", "reducir-humedad-habitacion", "temperatura-calefaccion-confort"]
+  },
+]; 
 
 export const sortedArticles = (): Article[] =>
   [...ARTICLES].sort((a, b) => b.published.localeCompare(a.published));
@@ -715,6 +815,8 @@ function blockText(b: Block): string {
       return `${b.title} ${b.items.join(" ")}`;
     case "note":
       return `${b.title} ${b.text}`;
+    case "image":
+      return b.caption ?? b.alt;
   }
 }
 
