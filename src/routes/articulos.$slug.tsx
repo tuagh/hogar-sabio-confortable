@@ -20,9 +20,9 @@ export const Route = createFileRoute("/articulos/$slug")({
     if (!a) return pageHead({ title: "Artículo no encontrado", description: SITE.description, path: `/articulos/${params.slug}`, noindex: true });
     const cat = getCategory(a.category);
     return pageHead({
-      title: a.title, description: a.description, path: `/articulos/${a.slug}`, type: "article",
+      title: a.title, description: a.description, path: `/articulos/${a.slug}`, type: "article", image: a.image?.src,
       jsonLd: [
-        { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.description, datePublished: a.published, dateModified: a.updated, inLanguage: "es-ES", author: { "@type": "Organization", name: SITE.author }, publisher: { "@type": "Organization", name: SITE.name }, mainEntityOfPage: absoluteUrl(`/articulos/${a.slug}`) },
+        { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.description, ...(a.image ? { image: a.image.src } : {}), datePublished: a.published, dateModified: a.updated, inLanguage: "es-ES", author: { "@type": "Organization", name: SITE.author }, publisher: { "@type": "Organization", name: SITE.name }, mainEntityOfPage: absoluteUrl(`/articulos/${a.slug}`) },
         breadcrumbLd([{ name: "Inicio", path: "/" }, { name: cat?.name ?? "", path: `/categoria/${a.category}` }, { name: a.title, path: `/articulos/${a.slug}` }]),
       ],
     });
