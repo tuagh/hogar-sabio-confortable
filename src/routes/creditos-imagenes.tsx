@@ -76,7 +76,8 @@ const credits = [
   {
     title: "Ventana abierta",
     author: "Stinglehammer",
-    license: "Licencia Creative Commons indicada en Wikimedia Commons; consultar ficha original",
+    license: "CC0 1.0 (dedicación al dominio público)",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     source: "https://commons.wikimedia.org/wiki/File:Open_window.jpg",
   },
   {
