@@ -17,9 +17,9 @@ function Home() {
   const latest = all.slice(1, 7);
   return (
     <>
-      <section className="mx-auto grid max-w-7xl gap-10 px-4 pb-12 pt-10 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:pt-16">
+      <section className="editorial-glow motion-reveal mx-auto grid max-w-7xl gap-10 px-4 pb-12 pt-10 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:pt-16">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-secondary">{SITE.tagline}</p>
+          <p className="editorial-kicker text-sm font-semibold uppercase tracking-[0.18em] text-secondary">{SITE.tagline}</p>
           <h1 className="mt-4 text-4xl font-extrabold leading-[1.08] text-primary sm:text-5xl lg:text-6xl">
             Una casa más cómoda y eficiente, sin grandes obras.
           </h1>
@@ -35,7 +35,7 @@ function Home() {
       </section>
 
       {featured && (
-        <section aria-labelledby="destacado" className="border-y border-border bg-card">
+        <section aria-labelledby="destacado" className="motion-reveal border-y border-border bg-card">
           <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-2 md:items-center">
             <Link to="/articulos/$slug" params={{ slug: featured.slug }} tabIndex={-1} aria-hidden="true" className="motion-image block overflow-hidden rounded-md">
               <ArticleImage article={featured} className="aspect-[16/10]" />
@@ -52,14 +52,14 @@ function Home() {
         </section>
       )}
 
-      <section aria-labelledby="ultimos" className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <section aria-labelledby="ultimos" className="motion-reveal mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <h2 id="ultimos" className="text-2xl font-bold text-primary">Últimos artículos</h2>
         <div className="mt-8 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
           {latest.map((a) => <ArticleCard key={a.slug} article={a} />)}
         </div>
       </section>
 
-      <section aria-labelledby="temas" className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <section aria-labelledby="temas" className="motion-reveal mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <h2 id="temas" className="text-2xl font-bold text-primary">Explora por temas</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {CATEGORIES.map((c) => {
