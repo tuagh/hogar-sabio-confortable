@@ -27,17 +27,17 @@ function Home() {
             Guías claras para entender tu consumo, combatir la humedad, frenar el frío y mejorar tu hogar paso a paso. Sin cifras inventadas ni promesas milagrosas.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/categoria/$slug" params={{ slug: "ahorro-energetico" }} className="rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">Empieza por el ahorro</Link>
-            <Link to="/sobre-nosotros" className="rounded-md border border-primary px-5 py-3 font-semibold text-primary hover:bg-accent">Cómo trabajamos</Link>
+            <Link to="/categoria/$slug" params={{ slug: "ahorro-energetico" }} className="motion-button rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90">Empieza por el ahorro</Link>
+            <Link to="/sobre-nosotros" className="motion-button rounded-md border border-primary px-5 py-3 font-semibold text-primary hover:bg-accent">Cómo trabajamos</Link>
           </div>
         </div>
-        <img src={salon} alt="Salón luminoso en invierno con radiador bajo la ventana y cortinas de lino" width={1400} height={788} fetchPriority="high" className="aspect-[4/3] w-full rounded-lg object-cover" />
+        <img src={salon} alt="Salón luminoso en invierno con radiador bajo la ventana y cortinas de lino" width={1400} height={788} fetchPriority="high" className="motion-image aspect-[4/3] w-full rounded-lg object-cover" />
       </section>
 
       {featured && (
         <section aria-labelledby="destacado" className="border-y border-border bg-card">
           <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-2 md:items-center">
-            <Link to="/articulos/$slug" params={{ slug: featured.slug }} tabIndex={-1} aria-hidden="true" className="block overflow-hidden rounded-md">
+            <Link to="/articulos/$slug" params={{ slug: featured.slug }} tabIndex={-1} aria-hidden="true" className="motion-image block overflow-hidden rounded-md">
               <ArticleImage article={featured} className="aspect-[16/10]" />
             </Link>
             <div>
@@ -65,7 +65,7 @@ function Home() {
           {CATEGORIES.map((c) => {
             const items = articlesInCategory(c.slug);
             return (
-              <div key={c.slug} className="rounded-lg border border-border bg-card p-6">
+              <div key={c.slug} className="motion-card rounded-lg border border-border bg-card p-6">
                 <h3 className="text-xl font-bold"><Link to="/categoria/$slug" params={{ slug: c.slug }} className="hover:text-primary">{c.name}</Link></h3>
                 <p className="mt-2 text-sm text-muted-foreground">{c.description}</p>
                 <ul className="mt-4 space-y-2 border-t border-border pt-4">
