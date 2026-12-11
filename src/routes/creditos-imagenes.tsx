@@ -65,7 +65,28 @@ const credits = [
     source: "https://commons.wikimedia.org/wiki/File:20151210E_electricity_bill_2015.jpg",
     licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
   },
-];
+
+  {
+    title: "Unidad interior de aire acondicionado tipo split",
+    author: "Antonio Mette",
+    license: "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Split_interni_condizionatori.jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+  },
+  {
+    title: "Ventana abierta",
+    author: "Stinglehammer",
+    license: "Licencia Creative Commons indicada en Wikimedia Commons; consultar ficha original",
+    source: "https://commons.wikimedia.org/wiki/File:Open_window.jpg",
+  },
+  {
+    title: "Ilustración de una ventana abierta",
+    author: "Mcbdixon",
+    license: "CC0 1.0 (dedicación al dominio público)",
+    source: "https://commons.wikimedia.org/wiki/File:Open_Window_01.png",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+  },
+]; 
 
 function CreditsPage() {
   return (
