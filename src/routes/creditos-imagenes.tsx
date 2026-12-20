@@ -45,6 +45,12 @@ const credits = [
     licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
   },
   {
+    title: "Burlete con cepillo en la parte inferior de una puerta",
+    author: "Brico Depôt",
+    license: "Fotografía de producto publicada por Brico Depôt; no se indica una licencia abierta.",
+    source: "https://www.bricodepot.es/burlete-bajo-puerta-pvc-con-cepillo-50-mm-x-1-m-blanco-3663602885375",
+  },
+  {
     title: "Radiador con termostato",
     author: "FrankenBeer",
     license: "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
@@ -123,7 +129,7 @@ function CreditsPage() {
             <p className="mt-2 text-sm text-muted-foreground">Autor: {item.author}</p>
             <p className="mt-1 text-sm text-muted-foreground">Licencia: {item.license}</p>
             <p className="mt-3 text-sm">
-              <a href={item.source} target="_blank" rel="noreferrer" className="font-medium text-primary underline underline-offset-2">Ver archivo original en Wikimedia Commons</a>
+              <a href={item.source} target="_blank" rel="noreferrer" className="font-medium text-primary underline underline-offset-2">Ver fuente original</a>
               {item.licenseUrl && <> · <a href={item.licenseUrl} target="_blank" rel="noreferrer" className="font-medium text-primary underline underline-offset-2">Consultar licencia</a></>}
             </p>
           </li>
