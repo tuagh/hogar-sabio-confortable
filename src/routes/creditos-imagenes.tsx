@@ -107,7 +107,21 @@ const credits = [
     source: "https://commons.wikimedia.org/wiki/File:Open_Window_01.png",
     licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
   },
-]; 
+  {
+    title: "Detector doméstico de monóxido de carbono",
+    author: "Santeri Viinamäki",
+    license: "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Carbon_monoxide_alarm.jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+  },
+  {
+    title: "Fuga de agua en una tubería corroída",
+    author: "Shamrock Lee",
+    license: "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Leak_in_rusted_pipe_bottom_view.jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+  },
+];
 
 function CreditsPage() {
   return (
