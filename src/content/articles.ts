@@ -701,7 +701,7 @@ export const ARTICLES: Article[] = [
     tags: ["aire acondicionado", "refrigeración", "filtros", "confort térmico"],
     published: "2026-12-11",
     updated: "2026-12-11",
-    image: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Split_interni_condizionatori.jpg?width=1280", alt: "Unidad interior de aire acondicionado tipo split instalada en una estancia" },
+    image: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Wall-mount_AC.jpg?width=1280", alt: "Unidad interior de aire acondicionado tipo split instalada en una estancia" },
     sections: [
       { id: "temperatura", heading: "Elige una temperatura razonable", blocks: [
         { type: "p", text: "El IDAE recomienda ajustar la refrigeración a 26 °C o más, siempre que resulte confortable y se adapte a las condiciones de la vivienda y de las personas que la ocupan. No conviertas el mando en una carrera por alcanzar la temperatura más baja: seleccionar 18 °C no hace que el equipo enfríe más rápido, pero puede prolongar el funcionamiento y provocar frío excesivo." },
@@ -790,6 +790,87 @@ export const ARTICLES: Article[] = [
       ]}
     ],
     related: ["evitar-condensacion-ventanas", "reducir-humedad-habitacion", "temperatura-calefaccion-confort"]
+  },
+  {
+    slug: "aislar-puertas-y-persianas-sin-obras",
+    title: "Cómo aislar puertas y persianas para evitar pérdidas de energía sin obras",
+    description: "Aprende a detectar corrientes bajo las puertas y en los cajones de persiana, elegir burletes y sellar rendijas sin bloquear la ventilación ni los mecanismos.",
+    standfirst: "Una puerta con holgura o un cajón de persiana mal aislado puede dejar entrar aire frío durante todo el invierno. Con unas comprobaciones sencillas puedes localizar los puntos débiles y mejorarlos sin hacer reformas.",
+    category: "aislamiento",
+    tags: ["aislar puertas", "burletes", "cajón de persiana", "corrientes de aire", "ahorro energético"],
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    image: { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Window_Seal_%285981333909%29.jpg/1280px-Window_Seal_%285981333909%29.jpg", alt: "Junta sellada alrededor del marco de una ventana, ejemplo de aislamiento de rendijas" },
+    sections: [
+      { id: "localizar-corrientes", heading: "Localiza por dónde se cuela el aire", blocks: [
+        { type: "p", text: "En un día fresco o ventoso, pasa la mano lentamente por el perímetro de la puerta, sobre todo por la parte inferior y las esquinas. Una tira fina de papel también ayuda: si se mueve cerca de la junta, puede haber una corriente. Comprueba igualmente el encuentro entre el marco y la pared y la zona por la que sale la cinta de la persiana." },
+        { type: "p", text: "No confundas una corriente con la ventilación necesaria de la vivienda. Las rejillas de ventilación y las entradas de aire previstas para aparatos de combustión deben permanecer libres." }
+      ]},
+      { id: "burlete-puerta", heading: "Elige el burlete adecuado para la puerta", blocks: [
+        { type: "p", text: "Para el hueco inferior puedes utilizar un bajo puerta de cepillo, goma o doble rodillo. Los modelos adhesivos son rápidos de colocar, mientras que los atornillados suelen resistir mejor el uso frecuente. En los laterales y la parte superior, una junta de espuma o caucho debe adaptarse al espacio sin impedir el cierre." },
+        { type: "ol", items: ["Mide el ancho de la puerta y el hueco que queda con ella cerrada.", "Limpia y seca el marco antes de pegar cualquier junta adhesiva.", "Corta el burlete a la medida y colócalo sin estirarlo.", "Abre y cierra varias veces: la puerta debe moverse sin rozar ni necesitar fuerza."] },
+        { type: "note", tone: "info", title: "No tapes cualquier abertura", text: "Si la puerta tiene una holgura prevista para la ventilación o forma parte de un sistema de combustión, consulta antes con un profesional. No reduzcas las entradas de aire necesarias para la seguridad." }
+      ]},
+      { id: "cajon-persiana", heading: "Mejora el aislamiento del cajón de la persiana", blocks: [
+        { type: "p", text: "El cajón puede ser un punto débil porque comunica con el exterior y suele tener juntas poco ajustadas. Si dispone de tapa registrable desde el interior, existen kits específicos de aislamiento con láminas o paneles finos. Antes de comprar, comprueba el espacio disponible y que el material no interfiera con el giro del eje ni con el recorrido de la persiana." },
+        { type: "ul", items: ["Revisa las juntas de la tapa y sustitúyelas si están deterioradas.", "Comprueba si la salida de la cinta tiene un pasacintas con cepillo o junta.", "Si instalas un aislante interior, deja libres el eje, los soportes y todas las partes móviles.", "No fuerces la tapa ni desmontes mecanismos eléctricos si no sabes cómo hacerlo."] },
+        { type: "note", tone: "safety", title: "Cuidado con el mecanismo", text: "No introduzcas espuma, telas ni materiales sueltos cerca del eje o de la cinta. Si la persiana está motorizada o el cajón presenta daños, pide ayuda a un instalador." }
+      ]},
+      { id: "juntas-marco", heading: "Sella las juntas fijas, no las partes móviles", blocks: [
+        { type: "p", text: "Las pequeñas fisuras entre el marco y la pared pueden sellarse con un producto adecuado al material y a si la junta está en interior o exterior. Retira el material viejo que esté suelto, limpia la superficie y aplica el sellador siguiendo las indicaciones del fabricante. No selles las uniones que permiten abrir la puerta ni los orificios de drenaje de carpinterías." },
+        { type: "p", text: "Si la corriente procede de una grieta grande, de una caja de persiana deteriorada o de una puerta deformada, el sellador superficial puede no resolver el origen. En esos casos conviene valorar una reparación." }
+      ]},
+      { id: "comprobar-resultado", heading: "Comprueba el resultado y mantén la ventilación", blocks: [
+        { type: "p", text: "Después de colocar los burletes, repite la prueba con papel y comprueba que las puertas cierran correctamente. Ventila a diario durante unos minutos, preferiblemente abriendo varias ventanas para renovar el aire con rapidez. Si has reducido infiltraciones, esta ventilación controlada cobra todavía más importancia." },
+        { type: "checklist", title: "Lista rápida antes de terminar", items: ["He localizado las corrientes en puertas y cajones de persiana.", "He medido el hueco antes de elegir el burlete.", "Las puertas cierran sin rozar ni hacer fuerza.", "El aislante no toca mecanismos ni partes móviles.", "No he tapado rejillas ni entradas de aire obligatorias.", "Mantengo una rutina diaria de ventilación."] }
+      ]},
+      { id: "cuando-profesional", heading: "Cuándo conviene llamar a un profesional", blocks: [
+        { type: "p", text: "Si la puerta está deformada, el marco se mueve, entra agua cuando llueve o el cajón de persiana está dañado, puede hacer falta reparar o ajustar la carpintería. También debes pedir asesoramiento si no sabes si una abertura cumple una función de ventilación o seguridad." },
+        { type: "p", text: "Para completar el aislamiento, puedes revisar también [cómo aislar una ventana del frío sin hacer obras](art:aislar-ventana-del-frio-sin-obras) y aprender a [reducir el consumo eléctrico en casa](art:reducir-consumo-electrico-en-casa)." }
+      ]}
+    ],
+    related: ["aislar-ventana-del-frio-sin-obras", "evitar-condensacion-ventanas", "reducir-consumo-electrico-en-casa"],
+  },
+  {
+    slug: "eliminar-moho-paredes-causas-limpieza-segura",
+    title: "Cómo eliminar el moho de las paredes: causas, limpieza segura y prevención",
+    description: "Aprende a reconocer por qué aparece el moho en las paredes, cómo actuar ante pequeñas manchas con seguridad y cuándo necesitas una revisión profesional.",
+    standfirst: "Limpiar una mancha puede mejorar el aspecto de la pared, pero si no corriges la humedad el moho volverá. La clave es identificar el origen, evitar exposiciones innecesarias y saber cuándo no conviene limpiarlo por cuenta propia.",
+    category: "humedad-y-ventilacion",
+    tags: ["moho", "humedad", "condensación", "ventilación", "limpieza segura"],
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    image: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Mold_on_wall1.jpg?width=1280", alt: "Manchas de moho visibles en una pared interior" },
+    sections: [
+      { id: "por-que-aparece", heading: "Por qué aparece moho en una pared", blocks: [
+        { type: "p", text: "El moho crece cuando hay humedad suficiente durante tiempo. En una vivienda puede deberse a condensación —por vapor interior y superficies frías—, a una filtración de lluvia o a una fuga de agua. También puede aparecer por humedad ascendente desde el terreno o por puentes térmicos en esquinas y encuentros de fachada." },
+        { type: "ul", items: ["En ventanas, esquinas frías y detrás de muebles suele estar relacionado con condensación y poca circulación de aire.", "Una mancha que empeora después de llover puede indicar una filtración.", "La humedad persistente cerca del suelo, con sales o pintura desprendida, puede tener otro origen y necesita diagnóstico."] },
+        { type: "p", text: "La ubicación orienta, pero no confirma por sí sola la causa. Si la mancha reaparece, crece o está acompañada de daños en el revestimiento, no te limites a cubrirla con pintura." }
+      ]},
+      { id: "antes-de-limpiar", heading: "Antes de limpiar: valora el tamaño y el origen", blocks: [
+        { type: "p", text: "Si la zona afectada es extensa, el material está muy deteriorado, el moho vuelve continuamente o sospechas que se encuentra dentro de paredes, falsos techos o sistemas de ventilación, evita manipularlo y solicita una evaluación profesional. También conviene extremar la precaución si en casa hay personas especialmente sensibles al moho o con problemas respiratorios." },
+        { type: "p", text: "En una mancha pequeña y superficial sobre una superficie dura y no porosa, puedes plantearte una limpieza doméstica prudente, siempre que no haya una fuga activa y puedas trabajar sin levantar polvo ni dispersar esporas." },
+        { type: "note", tone: "safety", title: "Protege a las personas", text: "Mantén alejados a niños y mascotas. Usa guantes, protección ocular y una mascarilla bien ajustada adecuada para partículas; ventila la estancia hacia el exterior y evita cepillar en seco, lijar o raspar la zona." }
+      ]},
+      { id: "limpieza-pequena", heading: "Cómo actuar ante una mancha pequeña en una superficie dura", blocks: [
+        { type: "ol", items: ["Lee las instrucciones del producto de limpieza y comprueba que es adecuado para la superficie.", "Prepara la zona: retira objetos cercanos, protege los materiales que puedan dañarse y evita que otras personas entren.", "Limpia con cuidado usando un paño húmedo y detergente adecuado, sin frotar en seco ni generar salpicaduras.", "Aclara o retira los restos según las indicaciones del producto y seca por completo la superficie.", "Desecha los paños desechables y los residuos en una bolsa cerrada; lávate bien las manos al terminar."] },
+        { type: "p", text: "Los materiales porosos —como placas de yeso laminado, papel pintado, aislamiento o textiles— pueden retener crecimiento en su interior. Si están afectados, a menudo no basta con limpiar la superficie y puede ser necesario retirar y sustituir el material de forma controlada." },
+        { type: "note", tone: "safety", title: "Nunca mezcles productos de limpieza", text: "No mezcles lejía con amoniaco, ácidos, vinagre ni otros limpiadores. Las mezclas pueden liberar gases peligrosos. No apliques biocidas o fungicidas de forma indiscriminada: sigue la etiqueta y no los uses como sustituto de eliminar la humedad." }
+      ]},
+      { id: "eliminar-humedad", heading: "Elimina la causa para evitar que vuelva", blocks: [
+        { type: "ul", items: ["Si hay una fuga, repara el origen y deja secar la zona antes de cerrar o pintar.", "Si entra agua desde el exterior, revisa juntas, cubierta, fachada o encuentros con ventanas con ayuda profesional cuando sea necesario.", "Si se trata de condensación, ventila a diario y utiliza extractores al cocinar o ducharte.", "Mantén una temperatura interior razonablemente estable y evita que el aire quede estancado detrás de muebles pegados a paredes frías.", "No seques ropa en una habitación cerrada sin ventilación suficiente."] },
+        { type: "p", text: "Un deshumidificador puede ayudar en determinadas circunstancias, pero no arregla una filtración ni sustituye una ventilación correcta. Antes de comprar uno, identifica qué aporta humedad a la estancia." },
+        { type: "p", text: "Puedes ampliar la información en [cómo reducir la humedad de una habitación](art:reducir-humedad-habitacion) y [cómo evitar la condensación en las ventanas](art:evitar-condensacion-ventanas)." }
+      ]},
+      { id: "cuando-profesional", heading: "Cuándo llamar a un profesional", blocks: [
+        { type: "checklist", title: "Pide una evaluación si…", items: ["La zona afectada es grande o se extiende por varias habitaciones.", "El moho reaparece poco después de limpiar.", "Hay olor a humedad persistente o daños en yeso, madera o aislamiento.", "La mancha aumenta después de lluvias o está cerca de tuberías.", "Sospechas humedad ascendente, filtraciones o crecimiento dentro de una pared.", "No puedes limpiar sin exponerte o dispersar polvo y esporas."] },
+        { type: "p", text: "Un técnico podrá identificar la fuente de humedad y determinar si hay que reparar una fuga, mejorar la ventilación, corregir un puente térmico o retirar materiales afectados. Si vives en un edificio, informa también al propietario o a la comunidad cuando el origen pueda estar en elementos comunes." }
+      ]},
+      { id: "resumen", heading: "La idea clave: limpiar no basta", blocks: [
+        { type: "p", text: "Una limpieza superficial solo es el primer paso cuando el problema es pequeño y está bien delimitado. Para que el moho no vuelva, hay que corregir la humedad, secar los materiales y mantener una ventilación adecuada. Si hay dudas sobre el origen o la extensión, prioriza un diagnóstico antes de tapar la mancha." }
+      ]}
+    ],
+    related: ["reducir-humedad-habitacion", "evitar-condensacion-ventanas", "aislar-ventana-del-frio-sin-obras"],
   },
 ]; 
 
