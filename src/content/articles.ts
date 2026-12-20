@@ -840,7 +840,7 @@ export const ARTICLES: Article[] = [
     tags: ["moho", "humedad", "condensación", "ventilación", "limpieza segura"],
     published: "2026-12-20",
     updated: "2026-12-20",
-    image: { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Mold_on_wall1.jpg/1280px-Mold_on_wall1.jpg", alt: "Manchas de moho visibles en una pared interior" },
+    image: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Mold_on_wall1.jpg?width=1280", alt: "Manchas de moho visibles en una pared interior" },
     sections: [
       { id: "por-que-aparece", heading: "Por qué aparece moho en una pared", blocks: [
         { type: "p", text: "El moho crece cuando hay humedad suficiente durante tiempo. En una vivienda puede deberse a condensación —por vapor interior y superficies frías—, a una filtración de lluvia o a una fuga de agua. También puede aparecer por humedad ascendente desde el terreno o por puentes térmicos en esquinas y encuentros de fachada." },
