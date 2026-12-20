@@ -872,6 +872,156 @@ export const ARTICLES: Article[] = [
     ],
     related: ["reducir-humedad-habitacion", "evitar-condensacion-ventanas", "aislar-ventana-del-frio-sin-obras"],
   },
+
+  {
+    slug: "prevenir-intoxicacion-monoxido-carbono",
+    title: "Cómo prevenir una intoxicación por monóxido de carbono en casa",
+    description: "Identifica los riesgos del monóxido de carbono, mantén los aparatos de combustión y la ventilación en buen estado y aprende cómo actuar ante una sospecha.",
+    standfirst: "El monóxido de carbono no se ve ni se huele, y una mala combustión puede acumularlo en una vivienda. La prevención depende del mantenimiento, la ventilación y el uso correcto de los aparatos.",
+    category: "calefaccion-y-climatizacion",
+    tags: ["monóxido de carbono", "calderas", "gas", "estufas", "seguridad doméstica"],
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    image: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Carbon_monoxide_alarm.jpg/1280px-Carbon_monoxide_alarm.jpg", alt: "Detector doméstico de monóxido de carbono sobre una superficie de madera" },
+    sections: [
+      { id: "que-es-y-de-donde-sale", heading: "Qué es y de dónde puede salir", blocks: [
+        { type: "p", text: "El monóxido de carbono (CO) es un gas tóxico, incoloro, inodoro y no irritante. Se produce cuando materiales como gas natural, propano, carbón, madera o derivados del petróleo no se queman correctamente, por ejemplo por falta de oxígeno o una evacuación defectuosa de los gases." },
+        { type: "p", text: "En una vivienda puede estar relacionado con calderas, calentadores, estufas de gas, braseros, chimeneas, estufas de leña o carbón y barbacoas. Un aparato que funciona con combustible necesita condiciones adecuadas de instalación, ventilación y evacuación." },
+        { type: "p", text: "El CO no es lo mismo que el olor a gas: el monóxido no tiene olor. No esperes a notar un olor extraño para sospechar de una mala combustión." }
+      ]},
+      { id: "mantenimiento", heading: "Mantén los aparatos y conductos en condiciones", blocks: [
+        { type: "ul", items: [
+          "Haz que la instalación y los aparatos de combustión sean revisados por profesionales habilitados, respetando la periodicidad que corresponda a cada equipo y normativa.",
+          "No pongas en marcha un aparato que presenta fallos, se apaga de forma anormal o muestra signos de deterioro.",
+          "No tapes rejillas de ventilación ni entradas de aire, aunque notes corrientes.",
+          "No alteres conductos, salidas de humos, calderas ni instalaciones de gas por tu cuenta.",
+          "Después de una reforma que cambie tabiques, puertas, ventanas o ventilaciones, pide que un profesional compruebe que la instalación sigue teniendo el aire y la evacuación necesarios."
+        ]},
+        { type: "p", text: "El Instituto Nacional de Toxicología y Ciencias Forenses recomienda comprobar la correcta instalación y revisión de calderas y calefactores, mantener ventiladas las estancias y no bloquear las rejillas. La periodicidad concreta de las inspecciones no es idéntica para todos los aparatos: consulta la documentación del equipo y la normativa aplicable." }
+      ]},
+      { id: "senales-alerta", heading: "Señales que requieren atención", blocks: [
+        { type: "ul", items: [
+          "Llama amarilla o anaranjada cuando el aparato debería funcionar correctamente con una llama estable.",
+          "Hollín, manchas oscuras o decoloración alrededor del aparato o de la salida de humos.",
+          "El aparato se apaga, funciona de forma irregular o aparecen humedades o condensación inusual cerca de él.",
+          "Dolor de cabeza, mareo, náuseas, cansancio, confusión o somnolencia en varias personas que comparten la vivienda."
+        ]},
+        { type: "note", tone: "safety", title: "Los síntomas pueden confundirse con una gripe", text: "No intentes diagnosticar una intoxicación por tu cuenta. Si varias personas se encuentran mal en una estancia con aparatos de combustión, salid al aire libre y solicitad ayuda urgente." }
+      ]},
+      { id: "detector-co", heading: "¿Conviene instalar un detector de CO?", blocks: [
+        { type: "p", text: "Un detector específico de monóxido de carbono añade una capa de aviso, especialmente en viviendas con aparatos de combustión. Elige un equipo destinado expresamente a detectar CO —no un detector de humo— y sigue al pie de la letra las instrucciones del fabricante sobre ubicación, instalación, pruebas y sustitución." },
+        { type: "p", text: "No existe una ubicación universal válida para todos los modelos: la distancia a aparatos, techos y paredes depende del diseño del detector y de sus instrucciones. No lo coloques donde pueda quedar tapado ni lo uses como sustituto del mantenimiento o de la ventilación." },
+        { type: "p", text: "Esta guía no presenta el detector como una obligación general para todas las viviendas existentes. Los requisitos pueden depender del tipo de edificio, instalación y normativa aplicable." }
+      ]},
+      { id: "que-hacer", heading: "Qué hacer si sospechas que hay monóxido", blocks: [
+        { type: "ol", items: [
+          "Salid inmediatamente al exterior y llevad con vosotros a las demás personas y mascotas, sin deteneros a buscar el origen.",
+          "Llamad al 112 desde fuera y explicad que sospecháis una posible exposición a monóxido de carbono.",
+          "No volváis a entrar ni utilicéis de nuevo el aparato hasta que los servicios de emergencia o un profesional cualificado indiquen que es seguro.",
+          "Aunque los síntomas mejoren al salir, solicitad valoración sanitaria urgente."
+        ]},
+        { type: "note", tone: "safety", title: "No arriesgues tu seguridad", text: "No vuelvas a entrar para apagar la caldera, abrir ventanas o rescatar objetos. La prioridad es salir y pedir ayuda desde un lugar seguro." }
+      ]},
+      { id: "lista-revision", heading: "Lista de comprobación para el invierno", blocks: [
+        { type: "checklist", title: "Antes de utilizar calefacción de combustión", items: [
+          "Sé qué aparatos de mi casa queman gas, madera, carbón u otro combustible.",
+          "Tengo localizadas las rejillas de ventilación y están despejadas.",
+          "He comprobado la fecha y las condiciones de revisión de cada aparato.",
+          "No hay hollín, manchas ni signos visibles de deterioro en aparatos o conductos.",
+          "Sé cómo salir de la vivienda y llamar al 112 si aparece una alarma o sospecha de CO.",
+          "Si tengo detector de CO, conozco su fecha de caducidad y he seguido las pruebas indicadas por el fabricante."
+        ]},
+        { type: "p", text: "Para mejorar el confort sin comprometer la ventilación, consulta también [cómo ventilar la casa en invierno](art:ventilar-casa-en-invierno-sin-perder-calor) y [a qué temperatura poner la calefacción](art:temperatura-calefaccion-confort)." }
+      ]},
+      { id: "fuentes", heading: "Fuentes y alcance de esta guía", blocks: [
+        { type: "ul", items: [
+          "Instituto Nacional de Toxicología y Ciencias Forenses, Ministerio de Justicia: [Monóxido de carbono](https://www.mjusticia.gob.es/es/institucional/organismos/instituto-nacional/servicios/servicio-informacion/intoxicaciones-frecuentes/monoxido-carbono).",
+          "Departamento de Interior y Seguridad Pública de la Generalitat de Catalunya: [Seguridad en el hogar](https://interior.gencat.cat/es/arees_dactuacio/proteccio_civil/consells_autoproteccio_emergencia/mes_consells_dautoproteccio/seguretat_a_la_llar/)."
+        ]},
+        { type: "p", text: "Las recomendaciones son generales. Las obligaciones de inspección y mantenimiento varían según el tipo de suministro, aparato, instalación y normativa vigente; ante dudas, consulta a la empresa mantenedora o a un instalador habilitado." }
+      ]}
+    ],
+    related: ["temperatura-calefaccion-confort", "ventilar-casa-en-invierno-sin-perder-calor", "usar-aire-acondicionado-eficientemente"],
+  },
+  {
+    slug: "detectar-y-evitar-fugas-agua-casa",
+    title: "Cómo detectar fugas de agua en casa antes de que causen daños",
+    description: "Aprende a localizar señales de fugas, comprobar el contador, revisar cisternas y grifos y actuar con seguridad ante una pérdida de agua.",
+    standfirst: "Una fuga pequeña puede pasar desapercibida durante semanas y acabar dañando muebles, paredes o la vivienda vecina. Unas comprobaciones sencillas ayudan a descubrirla antes.",
+    category: "ahorro-energetico",
+    tags: ["fugas de agua", "fontanería", "contador", "cisterna", "ahorro de agua"],
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    image: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Leak_in_rusted_pipe_bottom_view.jpg/1280px-Leak_in_rusted_pipe_bottom_view.jpg", alt: "Punto de fuga con corrosión y gotas de agua en una tubería" },
+    sections: [
+      { id: "senales-de-fuga", heading: "Señales de que puede haber una fuga", blocks: [
+        { type: "ul", items: [
+          "El contador registra consumo cuando todos los grifos y aparatos que usan agua están cerrados.",
+          "Aparecen manchas húmedas, pintura abombada, desconchones o un olor persistente a humedad.",
+          "Se oyen ruidos de agua en tuberías o cisternas cuando nadie está utilizando agua.",
+          "El inodoro pierde agua de forma continua hacia la taza, aunque no se vea un charco.",
+          "Un grifo, latiguillo, llave o conexión gotea, o hay humedad bajo el fregadero y los lavabos."
+        ]},
+        { type: "p", text: "Una mancha no demuestra por sí sola que la fuga esté justo detrás: el agua puede desplazarse por el interior de un tabique o forjado. Si no encuentras el origen, evita romper paredes y solicita una revisión." }
+      ]},
+      { id: "prueba-contador", heading: "Comprueba si el contador registra consumo sin motivo", blocks: [
+        { type: "ol", items: [
+          "Localiza el contador y la llave de paso de tu vivienda. En algunos edificios están en un armario común o en una zona técnica.",
+          "Asegúrate de que no se está usando agua: cierra grifos y comprueba que lavadora, lavavajillas, riego y otros equipos no estén llenando o funcionando.",
+          "Anota la lectura del contador antes de acostarte y vuelve a comprobarla por la mañana, antes de consumir agua.",
+          "Si la lectura ha cambiado sin que haya habido consumo, puede existir una fuga o algún equipo que haya utilizado agua. Repite la comprobación y consulta con la empresa suministradora o un fontanero."
+        ]},
+        { type: "p", text: "El MITECO describe esta prueba nocturna como una forma sencilla de detectar posibles fugas. Los contadores y sistemas de lectura no son todos iguales; si no sabes interpretar el tuyo, pide indicaciones a la empresa de agua." }
+      ]},
+      { id: "cisterna-y-grifos", heading: "Revisa cisternas, grifos y conexiones", blocks: [
+        { type: "ul", items: [
+          "Para comprobar una cisterna, puedes añadir unas gotas de colorante alimentario al agua del depósito sin tirar de la cadena. Si el color aparece en la taza sin accionar la descarga, puede haber una pérdida en el mecanismo.",
+          "Mira alrededor de la base del inodoro, las llaves de escuadra, los latiguillos y las conexiones visibles.",
+          "Seca la zona y coloca papel absorbente bajo una unión sospechosa para localizar pequeñas gotas.",
+          "Repara los grifos que gotean y sustituye juntas o piezas deterioradas con recambios adecuados."
+        ]},
+        { type: "p", text: "No fuerces conexiones antiguas ni intentes reparar tuberías empotradas si no tienes experiencia. Una manipulación incorrecta puede agravar la fuga." }
+      ]},
+      { id: "si-encuentras-fuga", heading: "Qué hacer cuando encuentras una fuga", blocks: [
+        { type: "ol", items: [
+          "Si el agua sigue saliendo, cierra la llave de paso de la vivienda si puedes hacerlo sin riesgo.",
+          "Aparta objetos y protege los muebles; recoge el agua solo si no existe riesgo eléctrico ni peligro por el estado del suelo o techo.",
+          "Si el agua está cerca de enchufes, aparatos o del cuadro eléctrico, no pises la zona mojada ni toques equipos. Aléjate y pide ayuda a un profesional o a emergencias si hay peligro inmediato.",
+          "Contacta con un fontanero o servicio de averías. Si vives de alquiler, informa al propietario; si afecta a elementos comunes o a otras viviendas, avisa también a la comunidad o administración de la finca.",
+          "Haz fotografías de los daños y conserva la información de la incidencia por si necesitas comunicarla al seguro."
+        ]},
+        { type: "note", tone: "safety", title: "Agua y electricidad: mantén la distancia", text: "No manipules enchufes, electrodomésticos ni el cuadro eléctrico desde una zona mojada. Si necesitas cortar la electricidad y no puedes hacerlo desde un lugar seco y seguro, no te acerques: solicita ayuda." }
+      ]},
+      { id: "ausencias", heading: "Antes de irte de viaje", blocks: [
+        { type: "p", text: "Si vas a ausentarte varios días, el MITECO recomienda cerrar la llave de paso del agua cuando no haya sistemas automáticos que necesiten suministro. Antes, comprueba si la vivienda tiene calefacción, riego, equipos o instalaciones que deban permanecer conectados y sigue las instrucciones de sus fabricantes." },
+        { type: "ul", items: [
+          "Localiza la llave general y asegúrate de que puedes accionarla sin herramientas ni fuerza excesiva.",
+          "Revisa visualmente las zonas bajo fregaderos, lavabos, lavadora, lavavajillas y termo.",
+          "No dejes en marcha aparatos que puedan llenar o evacuar agua si no es necesario.",
+          "Si hay riego automático, piscina o equipos que dependan del agua, configura la ausencia de forma compatible con su funcionamiento."
+        ]},
+        { type: "p", text: "En edificios con instalaciones compartidas, no cierres válvulas comunitarias ni manipules elementos que no pertenezcan a tu vivienda. Consulta a la administración de la finca si no identificas la llave correcta." }
+      ]},
+      { id: "cuando-profesional", heading: "Cuándo llamar a un profesional", blocks: [
+        { type: "checklist", title: "No lo dejes para después si…", items: [
+          "El contador registra consumo sin explicación tras repetir la prueba.",
+          "La humedad reaparece, aumenta o se extiende por paredes o techos.",
+          "La fuga está en una tubería empotrada, una montante o una zona común.",
+          "No puedes cerrar la llave de paso o la válvula está bloqueada.",
+          "Hay daños en otra vivienda o riesgo de afectar a la instalación eléctrica."
+        ]},
+        { type: "p", text: "En un piso, el punto de origen y el recorrido de la tubería ayudan a determinar si la reparación corresponde a la vivienda o a elementos comunes. La responsabilidad concreta depende de la instalación, los títulos y las circunstancias; comunícalo cuanto antes a la comunidad y al seguro cuando proceda." }
+      ]},
+      { id: "fuentes", heading: "Fuentes y lecturas relacionadas", blocks: [
+        { type: "ul", items: [
+          "Ministerio para la Transición Ecológica y el Reto Demográfico: [Consejos para el ahorro de agua](https://www.miteco.gob.es/content/dam/miteco/es/cambio-climatico/temas/educacion-formacion-sensibilizacion-del-publico/fichas-ahorro-agua_tcm30-171552.pdf).",
+          "Empresa Municipal Mixta d'Aigües de Tarragona (EMATSA): [Comprobación de fuga interior](https://www.ematsa.cat/es/tu-servicio/atencio-client/comprobacion-de-fuga-interior-y-acreditacion/)."
+        ]},
+        { type: "p", text: "Si una fuga ha provocado humedad o moho, consulta [cómo reducir la humedad en una habitación](art:reducir-humedad-habitacion) y [cómo eliminar el moho de las paredes con seguridad](art:eliminar-moho-paredes-causas-limpieza-segura)." }
+      ]}
+    ],
+    related: ["reducir-humedad-habitacion", "eliminar-moho-paredes-causas-limpieza-segura", "reducir-consumo-electrico-en-casa"],
+  },
 ]; 
 
 export const sortedArticles = (): Article[] =>
