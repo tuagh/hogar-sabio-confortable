@@ -800,7 +800,7 @@ export const ARTICLES: Article[] = [
     tags: ["aislar puertas", "burletes", "cajón de persiana", "corrientes de aire", "ahorro energético"],
     published: "2026-12-20",
     updated: "2026-12-20",
-    image: { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Window_Seal_%285981333909%29.jpg/1280px-Window_Seal_%285981333909%29.jpg", alt: "Junta sellada alrededor del marco de una ventana, ejemplo de aislamiento de rendijas" },
+    image: { src: "https://www.bricodepot.es/media/catalog/product/3/6/3663602885375_22c_bi.jpeg", alt: "Burlete con cepillo instalado en la parte inferior de una puerta para reducir las corrientes de aire" },
     sections: [
       { id: "localizar-corrientes", heading: "Localiza por dónde se cuela el aire", blocks: [
         { type: "p", text: "En un día fresco o ventoso, pasa la mano lentamente por el perímetro de la puerta, sobre todo por la parte inferior y las esquinas. Una tira fina de papel también ayuda: si se mueve cerca de la junta, puede haber una corriente. Comprueba igualmente el encuentro entre el marco y la pared y la zona por la que sale la cinta de la persiana." },
