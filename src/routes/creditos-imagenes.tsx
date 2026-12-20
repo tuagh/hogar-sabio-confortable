@@ -74,6 +74,20 @@ const credits = [
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
   },
   {
+    title: "Unidad interior de aire acondicionado tipo split, vista frontal",
+    author: "Douglas Paul Perkins",
+    license: "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Wall-mount_AC.jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+  },
+  {
+    title: "Moho en una pared interior",
+    author: "שי אבידן (Shai Avidan)",
+    license: "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    source: "https://commons.wikimedia.org/wiki/File:Mold_on_wall1.jpg",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+  },
+  {
     title: "Ventana abierta",
     author: "Stinglehammer",
     license: "CC0 1.0 (dedicación al dominio público)",
