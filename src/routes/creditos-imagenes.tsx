@@ -165,9 +165,9 @@ const credits = [
   },  {
     "title": "Radiador doméstico de agua",
     "author": "Numéro 1963",
-    "license": "GNU Free Documentation License 1.2 (GFDL 1.2)",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Radiateur_maison.JPG",
-    "licenseUrl": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
 ];
 
