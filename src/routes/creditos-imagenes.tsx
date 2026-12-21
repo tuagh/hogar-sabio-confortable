@@ -120,7 +120,7 @@ const credits = [
     license: "Creative Commons Attribution 4.0 International (CC BY 4.0)",
     source: "https://commons.wikimedia.org/wiki/File:Leak_in_rusted_pipe_bottom_view.jpg",
     licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
-  },,
+  },
   {
     "title": "Contador doméstico de gas natural",
     "author": "RadRafe",
