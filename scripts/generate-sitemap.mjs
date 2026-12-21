@@ -12,7 +12,7 @@ const articlesSection = articlesSource.split("export const ARTICLES: Article[] =
 if (!articlesSection) {
   throw new Error("No se ha podido localizar el listado ARTICLES.");
 }
-const articleSlugs = [...articlesSection.matchAll(/\bslug:\s*"([^"]+)"/g)].map((match) => match[1]);
+const articleSlugs = [...articlesSection.matchAll(/["']?slug["']?:\s*"([^"]+)"/g)].map((match) => match[1]);
 if (articleSlugs.length === 0) {
   throw new Error("El sitemap no se generará porque no se han encontrado artículos.");
 }
@@ -21,7 +21,7 @@ const categoriesSection = siteSource.split("export const CATEGORIES: Category[] 
 if (!categoriesSection) {
   throw new Error("No se ha podido localizar el listado CATEGORIES.");
 }
-const categorySlugs = [...categoriesSection.matchAll(/\bslug:\s*"([^"]+)"/g)].map((match) => match[1]);
+const categorySlugs = [...categoriesSection.matchAll(/["']?slug["']?:\s*"([^"]+)"/g)].map((match) => match[1]);
 
 const fixedPaths = [
   "/",
