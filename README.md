@@ -25,6 +25,7 @@ Build a complete first version:
    - Cómo aislar una ventana del frío sin hacer obras
    - A qué temperatura poner la calefacción para mantener el confort
 Do not invent exact savings, energy prices or regulatory claims. Explain that consumption depends on appliance, use, tariff and dwelling. Include practical checklists and internal links between articles, and sensible safety caveats.
+
 9. Make the homepage feel like a real, finished editorial publication, not a generic SaaS landing page. Use tasteful relevant home/energy imagery; avoid stock-photo overload.
 
 Implementation:
@@ -57,3 +58,5 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+<!-- Trigger a production rebuild so Netlify picks up the latest verified fixes. -->
