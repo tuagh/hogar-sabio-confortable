@@ -1021,7 +1021,7 @@ export const ARTICLES: Article[] = [
       ]}
     ],
     related: ["reducir-humedad-habitacion", "eliminar-moho-paredes-causas-limpieza-segura", "reducir-consumo-electrico-en-casa"],
-  },,
+  },
   {
     "slug": "como-entender-factura-gas-natural",
     "title": "Cómo entender la factura del gas natural y comprobar si pagas de más",
