@@ -1092,7 +1092,7 @@ export const ARTICLES: Article[] = [
         "blocks": [
           {
             "type": "p",
-            "text": "La Tarifa de Último Recurso (TUR) es una opción regulada para consumidores que cumplen los requisitos establecidos. La CNMC explica los tramos según consumo anual: TUR.1 para consumos inferiores a 5.000 kWh, TUR.2 entre 5.000 y 15.000 kWh y TUR.3 entre 15.000 y 50.000 kWh. La clasificación depende del consumo anual; comprueba siempre los requisitos y precios vigentes antes de cambiar."
+            "text": "La Tarifa de Último Recurso (TUR) es una opción regulada para consumidores que cumplen los requisitos establecidos. La CNMC explica los tramos según consumo anual: TUR.1 para consumos inferiores a 5.000 kWh, TUR.2 entre 5.000 y 15.000 kWh y TUR.3 entre 15.000 y 50.000 kWh. La clasificación depende del consumo anual; comprueba siempre los requisitos y precios vigentes antes de cambiar. Si también estás revisando el suministro eléctrico, consulta nuestra guía sobre [cómo entender la factura de la luz](art:como-entender-factura-luz) y [cómo elegir la potencia contratada](art:como-elegir-potencia-contratada)."
           }
         ]
       },
@@ -1161,7 +1161,7 @@ export const ARTICLES: Article[] = [
         "blocks": [
           {
             "type": "p",
-            "text": "Evita calentar durante horas una vivienda vacía. Programa el encendido para que la casa alcance una temperatura confortable cuando vayas a utilizarla y reduce la consigna durante ausencias. Por la noche, el IDAE indica que muchas personas pueden dormir con 15–17 °C; si la vivienda pierde mucho calor o hay personas vulnerables, adapta la pauta a sus necesidades."
+            "text": "Evita calentar durante horas una vivienda vacía. Programa el encendido para que la casa alcance una temperatura confortable cuando vayas a utilizarla y reduce la consigna durante ausencias. Por la noche, el IDAE indica que muchas personas pueden dormir con 15–17 °C; si la vivienda pierde mucho calor o hay personas vulnerables, adapta la pauta a sus necesidades. Para ajustar el confort por estancias, consulta también [la temperatura recomendada para la calefacción](art:temperatura-calefaccion-confort)."
           }
         ]
       },
@@ -1568,7 +1568,7 @@ export const ARTICLES: Article[] = [
         "blocks": [
           {
             "type": "p",
-            "text": "Una cámara infrarroja puede mostrar patrones de temperatura superficial y ayudar a localizar zonas anómalas. Para que la lectura sea útil suele hacer falta una diferencia suficiente entre interior y exterior y condiciones adecuadas; reflejos, radiación solar, viento y humedad pueden alterar la imagen. Una fotografía térmica no mide directamente el aislamiento ni identifica por sí sola la causa."
+            "text": "Una cámara infrarroja puede mostrar patrones de temperatura superficial y ayudar a localizar zonas anómalas. Para que la lectura sea útil suele hacer falta una diferencia suficiente entre interior y exterior y condiciones adecuadas; reflejos, radiación solar, viento y humedad pueden alterar la imagen. Una fotografía térmica no mide directamente el aislamiento ni identifica por sí sola la causa. Si detectas corrientes en los marcos, revisa también [cómo aislar una ventana del frío sin obras](art:aislar-ventana-del-frio-sin-obras)."
           }
         ]
       },
@@ -1688,7 +1688,7 @@ export const ARTICLES: Article[] = [
         "blocks": [
           {
             "type": "p",
-            "text": "Puede que el problema sea una válvula atascada, un detentor cerrado, un circuito desequilibrado o una avería de la bomba o caldera. No desmontes componentes hidráulicos: un técnico puede comprobar el caudal y el equilibrado."
+            "text": "Puede que el problema sea una válvula atascada, un detentor cerrado, un circuito desequilibrado o una avería de la bomba o caldera. No desmontes componentes hidráulicos: un técnico puede comprobar el caudal y el equilibrado. Para preparar el resto del sistema, sigue nuestra guía de [puesta a punto de la calefacción](art:poner-a-punto-calefaccion-invierno)."
           }
         ]
       },
