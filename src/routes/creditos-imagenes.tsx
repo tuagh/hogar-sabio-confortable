@@ -126,43 +126,50 @@ const credits = [
     "author": "RadRafe",
     "license": "Dominio público, según declaración del autor",
     "source": "https://commons.wikimedia.org/wiki/File:Gas_meter.JPG"
-  },\n  {
+  },
+  {
     "title": "Caldera mural de gas instalada en una cocina",
     "author": "Turbojet",
     "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Wall_mounted_boiler_in_kitchen.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },  {
+  },
+  {
     "title": "Humedad ascendente en la parte baja de una pared",
     "author": "Kebabknight",
     "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Rising-damp.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },  {
+  },
+  {
     "title": "Deshumidificador doméstico",
     "author": "V.B.Speranza",
     "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
     "source": "https://commons.wikimedia.org/wiki/File:A_Dehumidifier.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },  {
+  },
+  {
     "title": "Aislamiento acústico con lana mineral",
     "author": "Shacieneg technical",
     "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Sound_proof.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },  {
+  },
+  {
     "title": "Termografía de los puentes térmicos de Aqua Tower",
     "author": "Jim D'Aloisio",
     "license": "CC0 1.0 (dedicación al dominio público)",
     "source": "https://commons.wikimedia.org/wiki/File:Aqua_Tower_thermal_imaging.jpg",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-  },  {
+  },
+  {
     "title": "Válvula y llave de purga de un radiador",
     "author": "Sil10napel",
     "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Radiator_sleutel.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },  {
+  },
+  {
     "title": "Radiador doméstico de agua",
     "author": "Numéro 1963",
     "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
