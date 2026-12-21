@@ -126,7 +126,7 @@ const credits = [
     "author": "RadRafe",
     "license": "Dominio público, según declaración del autor",
     "source": "https://commons.wikimedia.org/wiki/File:Gas_meter.JPG"
-  },  {
+  },\n  {
     "title": "Caldera mural de gas instalada en una cocina",
     "author": "Turbojet",
     "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
@@ -151,7 +151,7 @@ const credits = [
     "source": "https://commons.wikimedia.org/wiki/File:Sound_proof.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },  {
-    "title": "Imagen termográfica de pérdidas de calor en un edificio",
+    "title": "Termografía de los puentes térmicos de Aqua Tower",
     "author": "Jim D'Aloisio",
     "license": "CC0 1.0 (dedicación al dominio público)",
     "source": "https://commons.wikimedia.org/wiki/File:Aqua_Tower_thermal_imaging.jpg",
