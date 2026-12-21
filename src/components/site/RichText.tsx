@@ -4,13 +4,13 @@ import type { ReactNode } from "react";
 /** Convierte [texto](art:slug) y [texto](cat:slug) en enlaces internos. */
 export function RichText({ text }: { text: string }) {
   const parts: ReactNode[] = [];
-  const re = /\[([^\]]+)\]\((art|cat):([a-z0-9-]+)\)/g;
+  const re = /\[([^\]]+)\]\((?:(art|cat):([a-z0-9-]+)|(https:\/\/[^)\s]+))\)/g;
   let last = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text))) {
     if (m.index > last) parts.push(text.slice(last, m.index));
-    const [, label, kind, slug] = m;
-    if (label && slug) {
+    const [, label, kind, slug, externalUrl] = m;
+    if (label && externalUrl) {\n      parts.push(<a key={m.index} href={externalUrl} target="_blank" rel="noopener noreferrer">{label}</a>);\n    } else if (label && slug) {
       parts.push(
         kind === "art" ? (
           <Link key={m.index} to="/articulos/$slug" params={{ slug }}>{label}</Link>
