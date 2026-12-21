@@ -1529,7 +1529,7 @@ export const ARTICLES: Article[] = [
     "updated": "2026-12-21",
     "image": {
       "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aqua_Tower_thermal_imaging.jpg",
-      "alt": "Imagen termográfica que muestra pérdidas de calor en los encuentros de la envolvente de un edificio"
+      "alt": "Termografía de Aqua Tower que muestra cómo las losas de los balcones atraviesan la envolvente aislada y generan puentes térmicos"
     },
     "sections": [
       {
