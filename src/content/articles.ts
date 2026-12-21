@@ -1021,7 +1021,793 @@ export const ARTICLES: Article[] = [
       ]}
     ],
     related: ["reducir-humedad-habitacion", "eliminar-moho-paredes-causas-limpieza-segura", "reducir-consumo-electrico-en-casa"],
+  },,
+  {
+    "slug": "como-entender-factura-gas-natural",
+    "title": "Cómo entender la factura del gas natural y comprobar si pagas de más",
+    "description": "Aprende a leer el término fijo, el consumo en kWh, los servicios añadidos y la tarifa de gas. Cómo comparar ofertas y revisar la tarifa TUR con la CNMC.",
+    "standfirst": "La factura del gas mezcla consumo, costes fijos, impuestos y, a veces, servicios adicionales. Separarlos ayuda a detectar qué puedes revisar y qué no depende de tus hábitos.",
+    "category": "ahorro-energetico",
+    "tags": [
+      "factura del gas",
+      "tarifa TUR",
+      "CNMC",
+      "consumo de gas"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "image": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gas_meter.JPG",
+      "alt": "Contador doméstico de gas natural"
+    },
+    "sections": [
+      {
+        "id": "partes-factura",
+        "heading": "Qué conceptos aparecen en la factura",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La factura suele separar el término fijo —la cantidad que pagas por tener activo el suministro durante el periodo— y el término variable, que depende de los kilovatios hora (kWh) consumidos y del precio contratado. A esto se añaden impuestos y otros conceptos que deben aparecer desglosados."
+          }
+        ]
+      },
+      {
+        "id": "lectura-real-estimada",
+        "heading": "Comprueba si la lectura es real o estimada",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Localiza las lecturas anterior y actual del contador y comprueba si la compañía indica que son reales o estimadas. Si la lectura es estimada, el consumo facturado puede no coincidir con el real; compara la siguiente factura y facilita la lectura por los canales de tu distribuidora si lo permite. El contador mide volumen, normalmente en metros cúbicos, y la factura lo convierte a kWh mediante un factor de conversión que también debe figurar."
+          }
+        ]
+      },
+      {
+        "id": "costes-adicionales",
+        "heading": "Revisa los importes que no son consumo",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Servicios de mantenimiento, seguros o asistencia: comprueba si los contrataste, cuánto cuestan y cuándo termina su permanencia.",
+              "Alquiler del contador, si no es de tu propiedad.",
+              "Periodo facturado y número de días: una factura de más días puede ser mayor aunque el consumo diario sea parecido.",
+              "Histórico de consumo: compara periodos equivalentes, especialmente invierno con invierno."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comparar-tarifas",
+        "heading": "Cómo comparar tu tarifa",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "En el mercado libre, cada comercializadora establece sus precios y condiciones. Compara el precio del kWh, el término fijo, la duración de los descuentos, los servicios adicionales y las penalizaciones por baja anticipada. Utiliza tu consumo anual real y no solo una cuota mensual estimada."
+          }
+        ]
+      },
+      {
+        "id": "tarifa-tur",
+        "heading": "Qué es la tarifa regulada TUR",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La Tarifa de Último Recurso (TUR) es una opción regulada para consumidores que cumplen los requisitos establecidos. La CNMC explica los tramos según consumo anual: TUR.1 para consumos inferiores a 5.000 kWh, TUR.2 entre 5.000 y 15.000 kWh y TUR.3 entre 15.000 y 50.000 kWh. La clasificación depende del consumo anual; comprueba siempre los requisitos y precios vigentes antes de cambiar."
+          }
+        ]
+      },
+      {
+        "id": "pasos-practicos",
+        "heading": "Antes de reclamar o cambiar",
+        "blocks": [
+          {
+            "type": "note",
+            "tone": "info",
+            "title": "Guarda la documentación",
+            "text": "Conserva la factura completa, el contrato, las condiciones particulares y las lecturas del contador. Si hay una lectura estimada o un servicio que no reconoces, contacta primero con la comercializadora y solicita una respuesta por escrito."
+          }
+        ]
+      },
+      {
+        "id": "fuentes",
+        "heading": "Fuentes oficiales",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Fuentes consultadas: CNMC, [guía para consumidores de gas y explicación de la factura](https://www.cnmc.es/facil-para-ti/que-hace-la-cnmc-para-consumidores/consumidores-gas) y [comparador oficial](https://comparador.cnmc.gob.es/). La tarifa y los precios pueden cambiar; consulta siempre la información vigente."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "como-entender-factura-luz",
+      "como-elegir-potencia-contratada",
+      "ahorrar-gas-calefaccion-casa"
+    ]
   },
+  {
+    "slug": "ahorrar-gas-calefaccion-casa",
+    "title": "Cómo ahorrar gas en casa sin pasar frío",
+    "description": "Medidas prácticas para reducir el consumo de gas en calefacción: ajustar el termostato, programar horarios, aprovechar el calor solar, purgar radiadores y mantener la caldera con seguridad.",
+    "standfirst": "Si calientas tu vivienda con gas, el ahorro más fiable empieza por evitar calentar habitaciones vacías y reducir las pérdidas de calor. No hace falta convertir la casa en un lugar frío.",
+    "category": "ahorro-energetico",
+    "tags": [
+      "ahorrar gas",
+      "calefacción de gas",
+      "termostato",
+      "radiadores",
+      "caldera"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "image": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wall_mounted_boiler_in_kitchen.jpg",
+      "alt": "Caldera mural de gas instalada en una cocina"
+    },
+    "sections": [
+      {
+        "id": "ajustar-temperatura",
+        "heading": "Ajusta la temperatura a la ocupación real",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "El IDAE recomienda como referencia unos 20–21 °C para el confort diurno en una vivienda ocupada, con ropa adecuada. La temperatura ideal depende de la actividad, la edad, la salud y el aislamiento de la casa; no es necesario mantener todas las habitaciones a la misma temperatura."
+          }
+        ]
+      },
+      {
+        "id": "horarios",
+        "heading": "Programa la calefacción según tus horarios",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Evita calentar durante horas una vivienda vacía. Programa el encendido para que la casa alcance una temperatura confortable cuando vayas a utilizarla y reduce la consigna durante ausencias. Por la noche, el IDAE indica que muchas personas pueden dormir con 15–17 °C; si la vivienda pierde mucho calor o hay personas vulnerables, adapta la pauta a sus necesidades."
+          }
+        ]
+      },
+      {
+        "id": "aprovechar-calor",
+        "heading": "Aprovecha el calor gratuito y limita las pérdidas",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Abre persianas y cortinas cuando dé el sol y ciérralas al anochecer para reducir la pérdida de calor por los cristales.",
+              "Ventila de forma breve y eficaz, abriendo varias ventanas durante unos minutos; evita dejar ventanas entreabiertas durante horas con la calefacción funcionando.",
+              "No cubras los radiadores ni coloques muebles grandes delante.",
+              "Sella corrientes de aire con burletes adecuados, sin bloquear rejillas de ventilación ni entradas de aire necesarias para la seguridad."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "radiadores-y-caldera",
+        "heading": "Cuida los radiadores y el equipo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Si tienes radiadores de agua, comprueba si necesitan purga cuando estén fríos: el aire acumulado puede hacer que la parte superior caliente menos. Mantén despejada la zona y utiliza válvulas termostáticas, si existen, para regular cada habitación. El mantenimiento de la caldera debe hacerlo personal habilitado y siguiendo el manual del fabricante."
+          }
+        ]
+      },
+      {
+        "id": "seguridad-gas",
+        "heading": "No sacrifiques la seguridad para ahorrar",
+        "blocks": [
+          {
+            "type": "note",
+            "tone": "safety",
+            "title": "Ventilación y aparatos de gas",
+            "text": "No tapes rejillas, no manipules la combustión ni la salida de humos y no realices reparaciones de la caldera por tu cuenta. Si notas olor a gas, no acciones interruptores ni produzcas llamas: abre puertas y ventanas, cierra la llave si puedes hacerlo sin riesgo, sal y llama al servicio de emergencias desde el exterior."
+          }
+        ]
+      },
+      {
+        "id": "calcular-ahorro",
+        "heading": "Comprueba el ahorro con datos reales",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Compara el consumo en kWh de facturas de periodos de duración y clima parecidos. Ten en cuenta los días facturados y las temperaturas exteriores: una factura menor no demuestra por sí sola que una medida haya funcionado si el invierno ha sido más suave."
+          }
+        ]
+      },
+      {
+        "id": "fuentes",
+        "heading": "Fuentes oficiales",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Fuentes consultadas: IDAE, [recomendaciones de ahorro energético en hogares](https://www.idae.es/ahorra-energia/recomendaciones-para-el-ahorro-energetico-en-hogares); CNMC, [guía de consumidores de gas](https://www.cnmc.es/facil-para-ti/que-hace-la-cnmc-para-consumidores/consumidores-gas)."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "temperatura-calefaccion-confort",
+      "como-entender-factura-gas-natural",
+      "como-purgar-radiadores-agua"
+    ]
+  },
+  {
+    "slug": "distinguir-tipos-humedad-paredes",
+    "title": "Humedad por condensación, filtración o capilaridad: cómo distinguirlas",
+    "description": "Aprende a reconocer señales habituales de condensación, filtraciones y humedad ascendente, qué comprobaciones hacer y cuándo pedir un diagnóstico profesional.",
+    "standfirst": "Una mancha húmeda no siempre tiene la misma causa. Limpiarla o pintar encima sin encontrar de dónde viene el agua suele hacer que el problema reaparezca.",
+    "category": "humedad-y-ventilacion",
+    "tags": [
+      "humedad en paredes",
+      "condensación",
+      "filtraciones",
+      "capilaridad",
+      "moho"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "image": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rising-damp.jpg",
+      "alt": "Mancha de humedad ascendente en la parte baja de una pared"
+    },
+    "sections": [
+      {
+        "id": "condensacion",
+        "heading": "1. Condensación: humedad que aparece en superficies frías",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Suele manifestarse como gotas en cristales, moho en esquinas, detrás de muebles o en zonas frías de paredes exteriores. Se produce cuando el vapor generado dentro de la vivienda entra en contacto con una superficie cuya temperatura es suficientemente baja. Puede empeorar con poca ventilación, puentes térmicos y exceso de humedad interior."
+          }
+        ]
+      },
+      {
+        "id": "filtracion",
+        "heading": "2. Filtración: agua que entra desde el exterior",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Puede aparecer tras lluvias, cerca de cubiertas, terrazas, fachadas, ventanas o encuentros constructivos. Las manchas suelen concentrarse alrededor del punto de entrada y pueden cambiar con los episodios de lluvia. Una fuga de una tubería también puede producir una mancha localizada, incluso aunque no llueva."
+          }
+        ]
+      },
+      {
+        "id": "capilaridad",
+        "heading": "3. Humedad ascendente o capilaridad",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A menudo afecta a la parte baja de muros en contacto con el terreno y puede acompañarse de pintura desprendida, yeso deteriorado o depósitos blanquecinos de sales. Sin embargo, una mancha baja no demuestra por sí sola que exista capilaridad: también puede deberse a una fuga, filtración o condensación en un punto frío."
+          }
+        ]
+      },
+      {
+        "id": "comprobaciones",
+        "heading": "Qué puedes observar antes de llamar a un profesional",
+        "blocks": [
+          {
+            "type": "ul",
+            "items": [
+              "Anota cuándo aparece la mancha y si aumenta después de llover.",
+              "Comprueba si hay tuberías, baños o bajantes cerca.",
+              "Observa si también se empañan las ventanas o aparece moho detrás de muebles.",
+              "Fotografía la evolución y evita tapar la zona con muebles.",
+              "Un higrómetro mide la humedad del aire, pero no identifica por sí solo el origen del agua dentro de un muro."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "diagnostico",
+        "heading": "No confundas una pista con un diagnóstico",
+        "blocks": [
+          {
+            "type": "note",
+            "tone": "safety",
+            "title": "Cuándo pedir una inspección",
+            "text": "Si la mancha crece, vuelve después de limpiarla, afecta a instalaciones eléctricas, desprende revestimientos o hay olor persistente y moho, pide una evaluación técnica. La humedad ascendente se diagnostica a veces de forma incorrecta; la confirmación puede requerir inspección y mediciones profesionales."
+          }
+        ]
+      },
+      {
+        "id": "fuentes",
+        "heading": "Fuentes técnicas consultadas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Gobierno del Reino Unido, [guía sobre causas de humedad y moho en viviendas](https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2); OCU, [información sobre humedades](https://www.ocu.org/)."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "reducir-humedad-habitacion",
+      "evitar-condensacion-ventanas",
+      "eliminar-moho-paredes-causas-limpieza-segura"
+    ]
+  },
+  {
+    "slug": "como-elegir-usar-deshumidificador",
+    "title": "Cómo elegir y utilizar un deshumidificador en casa",
+    "description": "Cuándo conviene usar un deshumidificador, qué capacidad valorar, dónde colocarlo, cómo controlar la humedad y por qué no sustituye a reparar filtraciones o mejorar la ventilación.",
+    "standfirst": "Un deshumidificador puede ayudar cuando el aire interior está demasiado húmedo, pero no arregla una tubería rota, una filtración ni un puente térmico. Antes de comprar, identifica qué problema quieres resolver.",
+    "category": "humedad-y-ventilacion",
+    "tags": [
+      "deshumidificador",
+      "humedad relativa",
+      "higrómetro",
+      "moho",
+      "ventilación"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "image": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Dehumidifier.jpg",
+      "alt": "Deshumidificador doméstico portátil"
+    },
+    "sections": [
+      {
+        "id": "cuando-conviene",
+        "heading": "Cuándo puede ser útil",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Puede ayudar en habitaciones donde la humedad ambiental permanece elevada, por ejemplo durante el secado de ropa en interiores o en espacios con ventilación limitada. Si la humedad procede de una entrada continua de agua, primero hay que reparar la causa; el aparato solo retirará parte del vapor mientras siga entrando humedad."
+          }
+        ]
+      },
+      {
+        "id": "medir-antes",
+        "heading": "Mide antes de comprar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Utiliza un higrómetro para observar la humedad relativa en distintos momentos del día. La Agencia de Protección Ambiental de Estados Unidos recomienda mantenerla, si es posible, entre el 30 y el 50 % y evitar que supere el 60 %. Son referencias orientativas: interpreta las lecturas junto con la presencia de condensación, moho y las condiciones reales de la vivienda."
+          }
+        ]
+      },
+      {
+        "id": "elegir",
+        "heading": "Qué características comparar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Compara la capacidad de extracción declarada en litros por día, el volumen de la estancia para el que está recomendado, el consumo eléctrico, el ruido, el tamaño del depósito y la posibilidad de drenaje continuo. La extracción real cambia con la temperatura y la humedad; no compares únicamente el número máximo de litros anunciado."
+          }
+        ]
+      },
+      {
+        "id": "uso-correcto",
+        "heading": "Cómo utilizarlo correctamente",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Colócalo siguiendo las distancias indicadas por el fabricante y mantén libres las entradas y salidas de aire. Cierra puertas y ventanas mientras funciona si así lo exige el manual, vacía el depósito antes de que rebose y limpia filtros y rejillas según las instrucciones. No lo coloques donde pueda mojarse ni cerca de duchas o bañeras."
+          }
+        ]
+      },
+      {
+        "id": "no-sustituye",
+        "heading": "El deshumidificador no soluciona todos los problemas",
+        "blocks": [
+          {
+            "type": "note",
+            "tone": "info",
+            "title": "No tapes la causa de la humedad",
+            "text": "Si aparecen manchas localizadas, pintura abombada o humedad tras la lluvia, investiga filtraciones o fugas. Si el moho vuelve siempre en esquinas frías, revisa ventilación, aislamiento y puentes térmicos. El aparato puede complementar la solución, pero no sustituirla."
+          }
+        ]
+      },
+      {
+        "id": "coste-y-salud",
+        "heading": "Valora el coste y la calidad del aire",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "El aparato consume electricidad y puede añadir calor al ambiente. Úsalo con una consigna razonable y comprueba si la humedad baja de forma estable. Mantén la ventilación necesaria para renovar el aire: recircular aire seco no elimina por sí solo contaminantes, olores ni dióxido de carbono."
+          }
+        ]
+      },
+      {
+        "id": "fuentes",
+        "heading": "Fuentes consultadas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "US Environmental Protection Agency, [guía sobre humedad interior y moho](https://www.epa.gov/mold/ten-things-you-should-know-about-mold) y [calidad del aire interior](https://www.epa.gov/indoor-air-quality-iaq/care-your-air-guide-indoor-air-quality)."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "reducir-humedad-habitacion",
+      "evitar-condensacion-ventanas",
+      "distinguir-tipos-humedad-paredes"
+    ]
+  },
+  {
+    "slug": "aislar-habitacion-ruido-sin-obras",
+    "title": "Cómo reducir el ruido en una habitación sin hacer obras",
+    "description": "Medidas realistas para reducir ruido exterior y molestias dentro de casa: localizar rendijas, mejorar ventanas, colocar burletes y entender los límites de cortinas, alfombras y paneles acústicos.",
+    "standfirst": "No todos los ruidos se solucionan de la misma manera. Antes de comprar espuma acústica o cortinas gruesas, conviene saber si el sonido entra por una rendija, atraviesa una ventana o se transmite por la estructura del edificio.",
+    "category": "aislamiento",
+    "tags": [
+      "aislamiento acústico",
+      "ruido en casa",
+      "ventanas",
+      "burletes",
+      "insonorización"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "image": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sound_proof.jpg",
+      "alt": "Lana mineral instalada como parte de un sistema de aislamiento acústico"
+    },
+    "sections": [
+      {
+        "id": "identificar-ruido",
+        "heading": "Primero identifica por dónde llega el ruido",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Si el ruido aumenta al acercarte a una ventana, cajón de persiana o puerta, puede haber transmisión por esos puntos débiles. Si se perciben pasos, golpes o vibraciones desde otra vivienda, el sonido puede transmitirse por forjados, paredes o elementos estructurales. Una solución superficial no suele resolver una transmisión estructural."
+          }
+        ]
+      },
+      {
+        "id": "rendijas",
+        "heading": "Sella las entradas de aire y los pequeños huecos",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Comprueba juntas de ventanas, encuentros de marcos y holguras de puertas. Un burlete compatible y bien instalado puede reducir el ruido que se cuela por una rendija, además de las corrientes de aire. No tapes rejillas de ventilación ni sistemas de renovación de aire."
+          }
+        ]
+      },
+      {
+        "id": "ventanas",
+        "heading": "Qué puedes mejorar en ventanas y persianas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Asegúrate de que las hojas cierran correctamente y de que las juntas están en buen estado. Las cortinas gruesas pueden reducir algo la reverberación dentro de la habitación, pero no sustituyen a una ventana con aislamiento acústico. El cajón de persiana y sus encuentros con la fachada también pueden ser puntos débiles."
+          }
+        ]
+      },
+      {
+        "id": "materiales",
+        "heading": "Espumas, paneles y lana mineral: para qué sirven",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los materiales porosos, como la lana mineral, se utilizan dentro de soluciones constructivas diseñadas para absorber sonido en la cámara. Los paneles ligeros colocados sobre una pared suelen mejorar la acústica interior —menos eco—, pero no garantizan impedir que el ruido atraviese el muro. Para aislamiento real importan la masa, la estanqueidad, la separación entre capas y la ejecución del conjunto."
+          }
+        ]
+      },
+      {
+        "id": "cuando-profesional",
+        "heading": "Cuándo necesitas una solución técnica",
+        "blocks": [
+          {
+            "type": "note",
+            "tone": "info",
+            "title": "No existe una solución universal",
+            "text": "Si el ruido procede de vecinos, instalaciones o tráfico y es intenso, consulta con un técnico acústico o una empresa especializada. El Código Técnico de la Edificación establece exigencias de protección frente al ruido en edificios, pero la mejora adecuada depende del elemento por el que se transmite."
+          }
+        ]
+      },
+      {
+        "id": "fuentes",
+        "heading": "Fuentes técnicas consultadas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Código Técnico de la Edificación, [Documento Básico HR: Protección frente al ruido](https://www.codigotecnico.org/DocumentosCTE/ProteccionRuido.html); IDAE, [documentación sobre aislamiento](https://www.idae.es/)."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "aislar-ventana-del-frio-sin-obras",
+      "aislar-puertas-y-persianas-sin-obras",
+      "detectar-puentes-termicos-casa"
+    ]
+  },
+  {
+    "slug": "detectar-puentes-termicos-casa",
+    "title": "Cómo detectar puentes térmicos en casa y qué hacer",
+    "description": "Dónde suelen aparecer los puentes térmicos, qué señales puedes observar, cómo ayuda una cámara termográfica y por qué conviene evitar soluciones improvisadas contra la condensación.",
+    "standfirst": "Si una esquina está siempre más fría que el resto de la habitación o aparece moho en torno a una ventana, puede existir un puente térmico. Detectarlo ayuda a decidir si basta con mejorar hábitos o hace falta una intervención en el aislamiento.",
+    "category": "aislamiento",
+    "tags": [
+      "puentes térmicos",
+      "aislamiento térmico",
+      "condensación",
+      "moho",
+      "termografía"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "image": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aqua_Tower_thermal_imaging.jpg",
+      "alt": "Imagen termográfica que muestra pérdidas de calor en los encuentros de la envolvente de un edificio"
+    },
+    "sections": [
+      {
+        "id": "que-es",
+        "heading": "Qué es un puente térmico",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Es una zona de la envolvente del edificio por la que el calor se transmite con más facilidad que por las superficies cercanas. Puede deberse a una interrupción del aislamiento o a un elemento más conductor que atraviesa esa capa. Aumenta las pérdidas de energía y puede enfriar la superficie interior."
+          }
+        ]
+      },
+      {
+        "id": "zonas-tipicas",
+        "heading": "Dónde suele aparecer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los puntos habituales son los encuentros entre fachada y forjado, pilares integrados en fachadas, dinteles y jambas de ventanas, cajas de persiana, uniones entre cubierta y pared y balcones que continúan la losa interior hacia el exterior."
+          }
+        ]
+      },
+      {
+        "id": "senales",
+        "heading": "Qué señales puedes observar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Busca diferencias persistentes de temperatura en esquinas, franjas sobre ventanas o encuentros de paredes y techos. El moho localizado puede aparecer cuando una superficie fría favorece la condensación, pero no demuestra por sí solo que exista un puente térmico: también hay que descartar filtraciones y exceso de humedad."
+          }
+        ]
+      },
+      {
+        "id": "termografia",
+        "heading": "Cómo ayuda la termografía",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Una cámara infrarroja puede mostrar patrones de temperatura superficial y ayudar a localizar zonas anómalas. Para que la lectura sea útil suele hacer falta una diferencia suficiente entre interior y exterior y condiciones adecuadas; reflejos, radiación solar, viento y humedad pueden alterar la imagen. Una fotografía térmica no mide directamente el aislamiento ni identifica por sí sola la causa."
+          }
+        ]
+      },
+      {
+        "id": "soluciones",
+        "heading": "Qué soluciones tienen sentido",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "En pequeñas rendijas puede bastar con mejorar el sellado, pero un puente térmico dentro de la estructura suele requerir una solución continua de aislamiento, diseñada para ese encuentro. No pegues placas aislantes sin estudiar antes la humedad, la ventilación, el comportamiento del muro y el riesgo de condensación dentro del cerramiento."
+          }
+        ]
+      },
+      {
+        "id": "profesional",
+        "heading": "Cuándo pedir un estudio",
+        "blocks": [
+          {
+            "type": "note",
+            "tone": "info",
+            "title": "Especialmente antes de aislar por dentro",
+            "text": "Si el moho reaparece, hay condensación dentro de la pared o quieres instalar aislamiento interior, consulta a un técnico con experiencia en rehabilitación energética. Una intervención mal diseñada puede desplazar la condensación hacia el interior del cerramiento y empeorar el problema."
+          }
+        ]
+      },
+      {
+        "id": "fuentes",
+        "heading": "Fuentes técnicas consultadas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Gobierno de Escocia, [guía sobre puentes térmicos y condensación](https://www.gov.scot/publications/guide-conversion-traditional-buildings-2/pages/42/); Historic England, [riesgos de las intervenciones de eficiencia energética](https://historicengland.org.uk/advice/technical-advice/retrofit-and-energy-efficiency-in-historic-buildings/improving-energy-efficiency-through-mitigation/risks-of-energy-efficiency-interventions/)."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "aislar-ventana-del-frio-sin-obras",
+      "distinguir-tipos-humedad-paredes",
+      "eliminar-moho-paredes-causas-limpieza-segura"
+    ]
+  },
+  {
+    "slug": "como-purgar-radiadores-agua",
+    "title": "Cómo purgar los radiadores de agua paso a paso",
+    "description": "Cuándo conviene purgar un radiador, cómo hacerlo con la calefacción apagada, qué señales indican aire en el circuito y qué revisar después sin manipular la caldera.",
+    "standfirst": "Si un radiador hace gorgoteos o se calienta menos por arriba que por abajo, puede tener aire acumulado. La purga es una tarea sencilla en muchos radiadores manuales, pero hay que hacerla con el circuito frío y comprobar después la presión según el manual.",
+    "category": "calefaccion-y-climatizacion",
+    "tags": [
+      "purgar radiadores",
+      "calefacción",
+      "radiadores de agua",
+      "presión caldera"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "image": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Radiator_sleutel.jpg",
+      "alt": "Llave y válvula de purga de un radiador doméstico"
+    },
+    "sections": [
+      {
+        "id": "cuando-purgar",
+        "heading": "Cómo saber si hace falta purgar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los indicios más habituales son que la parte superior del radiador permanece más fría que la inferior, se oyen gorgoteos o el calentamiento es irregular. Si el radiador está frío por completo, puede haber otras causas: válvula cerrada, falta de circulación, aire en otros puntos o un problema de equilibrado."
+          }
+        ]
+      },
+      {
+        "id": "antes-empezar",
+        "heading": "Antes de empezar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Apaga la calefacción y deja que los radiadores se enfríen. Ten a mano una llave de purga compatible o la herramienta indicada por el fabricante, un recipiente pequeño y un paño. Si el purgador está deteriorado, tiene fugas o no sabes identificarlo, no lo fuerces."
+          }
+        ]
+      },
+      {
+        "id": "pasos",
+        "heading": "Pasos para purgar un radiador manual",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Coloca el recipiente bajo el purgador, normalmente situado en la parte superior del radiador. Abre la válvula muy poco a poco, sin retirarla, hasta que deje de salir aire y aparezca un chorro de agua continuo. Cierra de nuevo sin apretar en exceso y seca la zona. Repite únicamente en los radiadores que lo necesiten."
+          }
+        ]
+      },
+      {
+        "id": "presion",
+        "heading": "Comprueba la presión después",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "En sistemas cerrados, la purga puede hacer que baje la presión del circuito. Consulta el manual de tu caldera para conocer el rango correcto y el procedimiento de comprobación; algunos equipos domésticos trabajan alrededor de 1–1,5 bar en frío, pero no es un valor universal. Si la presión cae repetidamente o no sabes cómo reponerla, llama al servicio técnico."
+          }
+        ]
+      },
+      {
+        "id": "precauciones",
+        "heading": "Cuándo no debes continuar por tu cuenta",
+        "blocks": [
+          {
+            "type": "note",
+            "tone": "safety",
+            "title": "Atención a la caldera y al agua caliente",
+            "text": "No purgues con la calefacción funcionando ni abras válvulas de la caldera que no conozcas. Si sale agua muy caliente, hay una fuga, el purgador no cierra o la presión no se estabiliza, detén la operación y contacta con un profesional."
+          }
+        ]
+      },
+      {
+        "id": "si-no-mejora",
+        "heading": "Si el radiador sigue sin calentar",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Puede que el problema sea una válvula atascada, un detentor cerrado, un circuito desequilibrado o una avería de la bomba o caldera. No desmontes componentes hidráulicos: un técnico puede comprobar el caudal y el equilibrado."
+          }
+        ]
+      },
+      {
+        "id": "fuentes",
+        "heading": "Fuentes consultadas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "OCU, [guía práctica para purgar radiadores y revisar la presión](https://www.ocu.org/vivienda-y-energia/calefaccion/consejos/purgar-el-radiador); IDAE, [recomendaciones para hogares](https://www.idae.es/ahorra-energia/recomendaciones-para-el-ahorro-energetico-en-hogares)."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "temperatura-calefaccion-confort",
+      "ahorrar-gas-calefaccion-casa",
+      "poner-a-punto-calefaccion-invierno"
+    ]
+  },
+  {
+    "slug": "poner-a-punto-calefaccion-invierno",
+    "title": "Cómo preparar la calefacción antes de que llegue el frío",
+    "description": "Revisión segura de radiadores, termostato, caldera y ventilación antes de encender la calefacción: qué puedes comprobar tú y qué debe revisar un profesional.",
+    "standfirst": "Una puesta a punto sencilla antes de la temporada de frío ayuda a detectar fallos cuando todavía no necesitas la calefacción a diario. La clave es revisar lo accesible y dejar las operaciones técnicas en manos de personal habilitado.",
+    "category": "calefaccion-y-climatizacion",
+    "tags": [
+      "preparar calefacción",
+      "mantenimiento caldera",
+      "radiadores",
+      "termostato",
+      "invierno"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "image": {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Radiateur_maison.JPG",
+      "alt": "Radiador doméstico de agua instalado junto a una pared"
+    },
+    "sections": [
+      {
+        "id": "revision-visual",
+        "heading": "1. Haz una revisión visual de los radiadores",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Comprueba que no hay goteos, manchas de óxido, golpes ni humedad en las conexiones. Retira ropa, muebles y objetos que bloqueen la salida de calor. Si ves una fuga, no intentes desmontar la llave: solicita asistencia."
+          }
+        ]
+      },
+      {
+        "id": "termostato",
+        "heading": "2. Comprueba el termostato y la programación",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Revisa las pilas si el modelo las utiliza, la hora, los horarios y la temperatura de consigna. Comprueba que el sensor no está junto a una fuente de calor, bajo el sol directo o tapado por cortinas. Programa la calefacción según la ocupación real."
+          }
+        ]
+      },
+      {
+        "id": "valvulas",
+        "heading": "3. Revisa válvulas y purgadores",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Asegúrate de que las válvulas termostáticas no están bloqueadas por muebles y que puedes accionarlas con normalidad. Si un radiador presenta gorgoteos o se calienta de forma desigual, consulta la guía de [cómo purgar radiadores](art:como-purgar-radiadores-agua). No fuerces mandos ni purgadores agarrotados."
+          }
+        ]
+      },
+      {
+        "id": "caldera",
+        "heading": "4. Deja la caldera y la instalación a punto",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Consulta el manual y verifica si corresponde una operación de mantenimiento o inspección. La revisión de la caldera y cualquier ajuste de combustión, gas, evacuación de humos o componentes internos deben realizarlos profesionales habilitados. La inspección periódica de la instalación de gas es un trámite distinto del mantenimiento del aparato."
+          }
+        ]
+      },
+      {
+        "id": "ventilacion",
+        "heading": "5. No bloquees la ventilación ni la salida de humos",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Mantén libres las rejillas de ventilación y comprueba visualmente que no están tapadas. No manipules conductos ni salidas de humos. Si detectas olor a gas, llama anómala, hollín, mareos o dolor de cabeza durante el funcionamiento, apaga el aparato si es seguro, ventila, sal de la vivienda y solicita ayuda urgente."
+          }
+        ]
+      },
+      {
+        "id": "lista-final",
+        "heading": "Lista rápida antes de encender",
+        "blocks": [
+          {
+            "type": "note",
+            "tone": "info",
+            "title": "Comprueba estos puntos",
+            "text": "Radiadores sin fugas y despejados; termostato con hora y programación correctas; purga solo si hay síntomas; rejillas libres; documentación de mantenimiento localizada; y revisión profesional al día cuando corresponda."
+          }
+        ]
+      },
+      {
+        "id": "fuentes",
+        "heading": "Fuentes oficiales y técnicas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "IDAE, [recomendaciones para calefacción y purga de radiadores](https://www.idae.es/ahorra-energia/recomendaciones-para-el-ahorro-energetico-en-hogares); MITECO, [Reglamento de Instalaciones Térmicas en los Edificios (RITE)](https://www.miteco.gob.es/es/energia/eficiencia/rite.html) y [medidas de seguridad con gas natural](https://www.miteco.gob.es/es/energia/hidrocarburos-nuevos-combustibles/gas/gas/medidas-seguridad.html)."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "como-purgar-radiadores-agua",
+      "temperatura-calefaccion-confort",
+      "ahorrar-gas-calefaccion-casa"
+    ]
+  }
 ]; 
 
 export const sortedArticles = (): Article[] =>
