@@ -1313,7 +1313,7 @@ export const ARTICLES: Article[] = [
         "blocks": [
           {
             "type": "p",
-            "text": "Gobierno del Reino Unido, [guía sobre causas de humedad y moho en viviendas](https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2); OCU, [información sobre humedades](https://www.ocu.org/)."
+            "text": "Gobierno del Reino Unido, [guía sobre causas de humedad y moho en viviendas](https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2)."
           }
         ]
       }
@@ -1501,7 +1501,7 @@ export const ARTICLES: Article[] = [
         "blocks": [
           {
             "type": "p",
-            "text": "Código Técnico de la Edificación, [Documento Básico HR: Protección frente al ruido](https://www.codigotecnico.org/DocumentosCTE/ProteccionRuido.html); IDAE, [documentación sobre aislamiento](https://www.idae.es/)."
+            "text": "Código Técnico de la Edificación, [Documento Básico HR: Protección frente al ruido](https://www.codigotecnico.org/pdf/Documentos/HR/DccHR.pdf); IDAE, [documentación sobre aislamiento](https://www.idae.es/)."
           }
         ]
       }
