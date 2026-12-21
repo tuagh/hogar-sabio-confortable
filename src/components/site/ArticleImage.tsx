@@ -14,7 +14,7 @@ export function ArticleImage({ article, className = "", priority = false }: { ar
         loading={priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : "auto"}
         decoding="async"
-        className={`block h-auto w-full object-cover ${className}`}
+        className={`block h-auto w-full ${article.slug === "como-elegir-usar-deshumidificador" ? "object-contain bg-muted" : "object-cover"} ${className}`}
       />
     );
   }
